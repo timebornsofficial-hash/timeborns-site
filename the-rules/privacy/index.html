@@ -4,10 +4,10 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>The Rules Privacy Policy — TimeBorns</title>
-  <meta name="description" content="The Rules privacy policy for Toss and Android, including local rule data, advertising, platform services, and Android system backup." />
+  <meta name="description" content="The Rules privacy policy: local rule data, Toss mini app travel plans, workout routines, manually entered expenses and PDF exports, plus advertising, platform services and separate Android backup." />
   <link rel="canonical" href="https://timeborns.com/the-rules/privacy/" />
   <meta property="og:title"       content="The Rules Privacy Policy — TimeBorns" />
-  <meta property="og:description" content="Your rules and records stay on your device. No account, no server, no cloud sync." />
+  <meta property="og:description" content="How The Rules stores rules and Toss mini app travel, workout and expense records, and how PDF exports, platform services, advertising and Android backup are handled." />
   <meta property="og:type"        content="website" />
   <meta property="og:url"         content="https://timeborns.com/the-rules/privacy/" />
   <meta property="og:image"       content="https://timeborns.com/assets/images/og-the-rules.jpg" />
@@ -22,8 +22,15 @@
   <link rel="icon" type="image/png" sizes="192x192" href="/favicon-192x192.png">
   <link rel="apple-touch-icon" href="/apple-touch-icon.png">
   <meta name="theme-color" content="#f7efe2">
+  <style>
+    .rules-policy { overflow-wrap: anywhere; }
+    .rules-policy .page-hero-sub, .rules-policy .policy-date, .rules-policy .policy-links-box p { color: var(--ink-mid); }
+    .rules-policy .footer-link { min-width: 0; }
+    .rules-policy .footer-icon { flex-shrink: 0; }
+    .rules-policy [id] { scroll-margin-top: 100px; }
+  </style>
 </head>
-<body>
+<body class="rules-policy">
 
   <!-- NAVIGATION -->
   <nav class="nav" role="navigation" aria-label="Main navigation">
@@ -65,7 +72,9 @@
     <div class="page-content">
 
       <div class="policy-date">
-        <strong>Effective Date:</strong> September 28, 2026 &nbsp;·&nbsp;
+        <strong>Initial Effective Date:</strong> September 28, 2026<br>
+        <strong>Revision Effective Date:</strong> November 23, 2026 — Toss mini app disclosures<br>
+        <span lang="ko">최초 시행: 2026-09-28 · 이번 개정 적용: 2026-11-23 (토스 미니앱 버전 설명 정비)</span><br>
         <strong>App:</strong> The Rules &nbsp;·&nbsp;
         <strong>Developer:</strong> Timeborns
         (<a href="mailto:timebornsofficial@gmail.com" style="color:var(--gold-dark);">timebornsofficial@gmail.com</a>)
@@ -77,6 +86,11 @@
           The Rules is a personal rulebook app. You write your own rules, mark them as kept,
           and build streaks over time. It is available as a mini app inside Toss and as a
           standalone Android app distributed through Google Play.
+        </p>
+        <p>
+          The <strong>Toss mini app version (<span lang="ko">토스 미니앱 버전</span>)</strong>
+          also includes travel plans, workout routines, a manually maintained expense table,
+          and PDF exports. The Toss-specific descriptions below do not describe the separate Android app's feature or access terms.
         </p>
         <p>
           <strong>Your rule text, success records, streaks, points, achievements, and app settings
@@ -100,9 +114,26 @@
           <li>Your in-app points balance and how many rule slots you have unlocked</li>
           <li>Basic app settings</li>
         </ul>
+        <h3 id="toss-data">2.1 Toss Mini App Version — Additional Local Records</h3>
+        <p lang="ko">
+          토스 미니앱 버전의 지출정리에 직접 입력한 항목명, 금액, 결제일, 결제수단 별칭과 메모는 기기에 저장됩니다.
+          은행·카드사와 자동으로 연동하거나 실제 결제를 처리하는 기능은 제공하지 않습니다.
+        </p>
+        <ul>
+          <li>Travel plan names and dates, daily itinerary items, notes, and checks you enter</li>
+          <li>Workout routine names, ordered exercise and rest steps, notes, and timer durations you set</li>
+          <li>The expense table name, sectors, item names, optional expected amounts, payment days, payment-method aliases, and notes you enter</li>
+          <li>Travel-plan, workout-slot, and expense-table access expiry times; per-tab remaining PDF export counts; and reward-processing records used to avoid duplicate grants</li>
+        </ul>
         <p>
-          Timeborns has no ability to read any of this. It is not transmitted to us,
-          and we hold no copy of it.
+          Expense amounts are user-entered estimates. A blank amount is stored as not entered,
+          rather than zero, and is excluded from the expected monthly total. Payment-method
+          aliases are labels you choose, not connections to accounts or cards.
+        </p>
+        <p>
+          These records are kept in the mini app's on-device storage through Toss platform storage.
+          The Rules does not upload this content to a Timeborns server or provide Timeborns cloud synchronization.
+          PDF export and separate platform or advertising processing are described below.
         </p>
       </div>
 
@@ -112,8 +143,8 @@
           <li>No Timeborns account credentials</li>
           <li>No contacts, photos, camera, microphone, or calendar access</li>
           <li>No location data</li>
-          <li>No health or biometric data</li>
-          <li>No payment or financial information</li>
+          <li>No automatic access to health or biometric records; workout routines in the Toss mini app are entered by you</li>
+          <li>No bank or card account credentials, automatic bank or card transaction lookup, or payment processing. The Toss mini app does store the expense information you enter, as described in Section 2.1.</li>
         </ul>
         <p>
           The Android app requests internet and network access for advertising and may request
@@ -154,6 +185,12 @@
           operated by Toss. Toss's own privacy policy and terms apply to that environment.
           Timeborns does not receive your Toss account credentials or a copy of your rules.
         </p>
+        <p>
+          The Toss mini app stores the records described in Section 2 locally. It does not
+          provide automatic backup or synchronization between devices. The Android system
+          backup described in Section 5.2 is specific to the separate Android app; it is not
+          a backup feature provided by the Toss mini app.
+        </p>
 
         <h3>5.2 Android and Google Play</h3>
         <p>
@@ -177,6 +214,26 @@
           app's local data. Timeborns does not maintain a server-side copy of your rule content
           and cannot restore it from a Timeborns server.
         </p>
+        <h3>6.1 Toss Mini App Version — Expiry, Deletion, and PDF Export</h3>
+        <p>
+          Travel plans, workout routines, and expense records are not automatically deleted
+          when their three-month access period expires or when a trip ends. You can still view
+          and delete them; PDF export remains available subject to separate PDF counts.
+          Editing requires renewal, and an expired workout slot also prevents starting a new run.
+        </p>
+        <p>
+          When you request a PDF, the app creates an image-based document from the selected
+          travel plan, saved workout routine, or expense table and passes it to the platform's
+          file-saving interface. The file contains the information you chose to export,
+          which may include your notes and manually entered expenses. You choose where to keep
+          or share the file using the options available on your device.
+        </p>
+        <p>
+          PDF files are readable copies, not backups that restore the app's data, access periods,
+          or remaining export counts. Deleting a record in the app does not delete a PDF
+          already saved or shared elsewhere. Manage those copies separately in the relevant
+          device, storage, or sharing service.
+        </p>
         <p>
           On Android, an operating-system backup or device-transfer copy may exist separately
           according to your Android and Google backup settings. Its retention and deletion are
@@ -198,6 +255,10 @@
         <p>
           Timeborns does not maintain a server-side account, profile, or copy of your rule content.
           You can view, edit, and delete your rules and records directly within the app.
+        </p>
+        <p>
+          For the Toss mini app's expired travel, workout, and expense records, viewing and
+          deletion remain available; editing requires renewal as described in Section 6.1.
         </p>
         <p>
           Data handled independently by Toss, Google Play, Google Mobile Ads, or Android system
