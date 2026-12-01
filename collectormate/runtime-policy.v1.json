@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "revision": 1,
-  "updatedAt": "2026-12-01T08:23:11Z",
+  "revision": 2,
+  "updatedAt": "2026-12-01T12:25:29Z",
   "cacheMaxAgeSeconds": 900,
   "externalImages": {
-    "enabled": false,
+    "enabled": true,
     "provider": "cardcorpus",
     "allowedHosts": [
       "img.cardcorpus.com"

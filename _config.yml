@@ -1,0 +1,11 @@
+# Keep internal review evidence out of the existing GitHub Pages/Jekyll artifact.
+# Standard Jekyll excludes are retained for the legacy Pages build.
+exclude:
+  - Gemfile
+  - Gemfile.lock
+  - node_modules
+  - vendor/bundle/
+  - vendor/cache/
+  - vendor/gems/
+  - vendor/ruby/
+  - collectormate/_review.md
