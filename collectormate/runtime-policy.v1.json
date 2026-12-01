@@ -1,0 +1,15 @@
+{
+  "schemaVersion": 1,
+  "revision": 1,
+  "updatedAt": "2026-12-01T08:23:11Z",
+  "cacheMaxAgeSeconds": 900,
+  "externalImages": {
+    "enabled": false,
+    "provider": "cardcorpus",
+    "allowedHosts": [
+      "img.cardcorpus.com"
+    ],
+    "blockedCardIds": [],
+    "blockedImageIds": []
+  }
+}

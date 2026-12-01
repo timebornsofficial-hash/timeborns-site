@@ -1,0 +1,119 @@
+/* CollectorMate only. Shared brand tokens and other apps remain unchanged. */
+.collectormate-page, .collectormate-home-card, .collectormate-contact {
+  --cm-font: -apple-system, BlinkMacSystemFont, "Segoe UI", "Malgun Gothic", sans-serif;
+  --cm-mint: #dce9dd;
+  --cm-green: #345644;
+  --cm-lavender: #e9e3f1;
+  font-family: var(--cm-font);
+  color: var(--ink);
+  overflow-wrap: anywhere;
+}
+.collectormate-page { line-height: 1.8; }
+.collectormate-page main { padding-top: 72px; }
+.collectormate-page h1, .collectormate-page h2, .collectormate-page h3 { font-family: var(--cm-font); line-height: 1.4; word-break: keep-all; }
+.collectormate-page h1 { font-size: clamp(2rem, 3.4vw, 3.15rem); letter-spacing: -.055em; }
+.collectormate-page h2 { font-size: clamp(1.45rem, 2.2vw, 2rem); letter-spacing: -.035em; margin-bottom: 20px; }
+.collectormate-page h3 { font-size: 1.1rem; margin-bottom: 10px; }
+.collectormate-page p + p { margin-top: 14px; }
+.collectormate-page a:not(.nav-logo):not(.cm-button), .collectormate-contact a { text-underline-offset: 4px; }
+.collectormate-page :focus-visible, .collectormate-contact :focus-visible { outline: 3px solid var(--cm-green); outline-offset: 4px; }
+.collectormate-page [id] { scroll-margin-top: 96px; }
+.collectormate-page .nav-links a { font-family: var(--cm-font); letter-spacing: 0; font-size: .94rem; }
+.collectormate-page .nav-links a::after { display: none; }
+.collectormate-page .nav-links a[aria-current="page"] { text-decoration: underline; color: var(--ink); }
+.collectormate-page .cm-wrap { max-width: 1120px; margin-inline: auto; padding-inline: 32px; }
+.collectormate-page .cm-narrow { max-width: 840px; }
+.collectormate-page .cm-hero { padding-block: 64px 72px; border-bottom: 1px solid #d8c8a9; }
+.collectormate-page .cm-hero-grid { display: grid; grid-template-columns: 1.1fr 1fr; gap: 56px; align-items: center; }
+.collectormate-page .cm-eyebrow { color: var(--cm-green); font-size: .85rem; font-weight: 700; letter-spacing: .04em; margin-bottom: 14px; }
+.collectormate-page .cm-lead { color: var(--ink-mid); font-size: 1.06rem; margin-top: 24px; max-width: 38em; word-break: keep-all; }
+.collectormate-page .cm-status { display: inline-block; background: var(--cm-mint); color: #284431; border: 1px solid #a8bfab; border-radius: 4px; padding: 5px 12px; font-size: .85rem; font-weight: 600; margin-bottom: 20px; }
+.collectormate-page .cm-actions { display: flex; gap: 12px; flex-wrap: wrap; margin-top: 26px; }
+.collectormate-page .cm-button { display: inline-flex; justify-content: center; align-items: center; min-height: 48px; padding: 11px 21px; border: 1px solid var(--cm-green); border-radius: 4px; color: var(--cream); background: var(--cm-green); text-decoration: none; font-weight: 600; text-align: center; }
+.collectormate-page .cm-button-secondary { color: var(--cm-green); background: transparent; }
+.collectormate-page .cm-button:hover { background: #254333; color: #fff; }
+.collectormate-page .cm-section { padding-block: 60px; border-bottom: 1px solid #ded3bc; }
+.collectormate-page .cm-section:last-child { border-bottom: 0; }
+.collectormate-page .cm-section-intro { color: var(--ink-mid); max-width: 44em; margin-bottom: 28px; }
+.collectormate-page .cm-cards { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; }
+.collectormate-page .cm-card { background: var(--cream); border: 1px solid #ddd0b6; border-radius: 6px; padding: 26px; min-width: 0; }
+.collectormate-page .cm-card p { color: var(--ink-mid); font-size: .97rem; }
+.collectormate-page .cm-number { display: block; font-family: Georgia, serif; font-size: 2rem; color: #526850; margin-bottom: 18px; }
+.collectormate-page .cm-flow { display: grid; grid-template-columns: repeat(5, 1fr); list-style: none; gap: 12px; padding: 0; margin-top: 24px; }
+.collectormate-page .cm-flow li { background: var(--cream); padding: 18px; border-top: 2px solid #bda16b; font-size: .93rem; }
+.collectormate-page .cm-prose .cm-flow li + li { margin-top: 0; }
+.collectormate-page .cm-flow strong { display: block; margin-bottom: 7px; }
+.collectormate-page .cm-note { background: #ede7db; border-left: 3px solid #a18242; padding: 22px 24px; margin-top: 24px; font-size: .95rem; }
+.collectormate-page .cm-note p { color: var(--ink-mid); }
+.collectormate-page .cm-draft { border-left-color: #6b537d; background: var(--cm-lavender); }
+.collectormate-page .cm-toc { background: var(--cream); border: 1px solid #ddd0b6; border-radius: 4px; padding: 22px 26px; margin-block: 32px 8px; }
+.collectormate-page .cm-toc ul { display: flex; flex-wrap: wrap; gap: 10px 24px; list-style: none; padding: 0; }
+.collectormate-page .cm-toc a { color: var(--ink-mid); }
+.collectormate-page .cm-prose ul, .collectormate-page .cm-prose ol { padding-left: 1.35em; margin-top: 16px; }
+.collectormate-page .cm-prose li + li { margin-top: 10px; }
+.collectormate-page .cm-prose a:not(.cm-button), .collectormate-page .cm-faq a { color: #4e542d; text-decoration: underline; }
+.collectormate-page .cm-faq details { border-top: 1px solid #d8c8a9; padding-block: 17px; }
+.collectormate-page .cm-faq details:last-child { border-bottom: 1px solid #d8c8a9; }
+.collectormate-page .cm-faq summary { cursor: pointer; font-weight: 600; padding-right: 12px; }
+.collectormate-page .cm-faq details p { color: var(--ink-mid); margin-top: 12px; padding-left: 18px; }
+.collectormate-page .cm-data { margin-top: 24px; }
+.collectormate-page .cm-data > div { padding: 20px 0; border-top: 1px solid #d8c8a9; }
+.collectormate-page .cm-data dt { font-weight: 700; margin-bottom: 8px; }
+.collectormate-page .cm-data dd { color: var(--ink-mid); margin: 0; }
+.collectormate-page .cm-meta { color: var(--ink-mid); font-size: .87rem; margin-top: 20px; }
+.collectormate-page .cm-doc-links { display: flex; flex-wrap: wrap; gap: 12px 24px; margin-top: 20px; }
+.collectormate-page .cm-footer { border-top: 1px solid #cfbea0; background: var(--parchment-mid); padding-block: 36px; font-size: .9rem; color: var(--ink-mid); }
+.collectormate-page .cm-footer a { color: var(--ink-mid); }
+.collectormate-page .cm-footer .cm-doc-links { margin-block: 16px; }
+.collectormate-page .cm-skip { position: fixed; z-index: 200; left: 16px; top: -100px; background: var(--cream); padding: 12px; }
+.collectormate-page .cm-skip:focus { top: 12px; }
+/* Original abstract binder concept, not an application screenshot. */
+.collectormate-page .cm-illustration { padding: 35px 20px 22px; background: linear-gradient(145deg, #e0e8db, #eee7d9 70%); border: 1px solid #c4cbb7; border-radius: 6px; }
+.collectormate-page .cm-book { display: grid; grid-template-columns: 1fr 1fr; gap: 15px; padding: 19px; border: 8px solid #607c6a; border-left-width: 12px; border-radius: 7px; background: #f3f0e8; box-shadow: 9px 12px 0 #c6d2c3; transform: rotate(-3deg); }
+.collectormate-page .cm-sheet { display: grid; grid-template-columns: repeat(3, 1fr); gap: 7px; }
+.collectormate-page .cm-slot { aspect-ratio: 2/3; border: 1px solid #bdc5b6; background: #e6e9df; border-radius: 2px; position: relative; }
+.collectormate-page .cm-slot:nth-child(3n+1) { background: #d0dcca; }
+.collectormate-page .cm-slot:nth-child(4n) { background: #ded6e6; }
+.collectormate-page .cm-slot:nth-child(5n)::after { content: ''; position: absolute; inset: 25% 22%; border: 1px solid #857695; border-radius: 50% 50% 3px 3px; }
+.collectormate-page .cm-slot.cm-empty { background: transparent; border-style: dashed; }
+.collectormate-page .cm-illustration figcaption { font-size: .8rem; color: #405441; margin-top: 32px; text-align: center; }
+.collectormate-home-card .app-card-visual { background: #dce9dd; display: grid; place-items: center; }
+.collectormate-home-card .app-card-visual::before { display: none; }
+.collectormate-home-card .app-card-name { color: #2c4032; text-shadow: none; font-family: var(--cm-font); letter-spacing: -.03em; }
+.collectormate-home-card .cm-mini-book { width: 105px; height: 145px; background: #5b7865; border: 1px solid #36523f; border-left: 9px solid #3e5948; border-radius: 4px 10px 10px 4px; box-shadow: 9px 8px 0 #c2cebc; transform: rotate(-7deg); display: grid; place-items: center; color: #f5f0e4; font: 2rem Georgia, serif; }
+body.site-home .collectormate-home-card .app-card-coming { background: #345644; color: #fff; font-family: var(--cm-font); letter-spacing: 0; font-size: .78rem; text-transform: none; left: 10px; right: auto; max-width: calc(100% - 20px); }
+body.site-home .collectormate-home-card .app-card-desc { font-family: var(--cm-font); line-height: 1.8; }
+.collectormate-contact { border: 1px solid #cabb9d; background: var(--cream); margin-top: 36px; padding: 28px; border-radius: 6px; line-height: 1.85; }
+.collectormate-contact h2 { font: 700 1.35rem/1.5 var(--cm-font); margin-bottom: 14px; }
+.collectormate-contact p + p { margin-top: 14px; }
+.collectormate-contact a { color: #345644; text-decoration: underline; }
+.collectormate-contact .cm-doc-links { display: flex; flex-wrap: wrap; gap: 12px 20px; margin-top: 20px; }
+@media (min-width: 1041px) {
+  /* Six products: keep the existing cards, balance the added item in two rows. */
+  body.site-home .collectormate-home-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+}
+/* The existing contact email overflowed at 320px; keep the fix on this page. */
+body.collectormate-contact-page .contact-email-link { display: inline-block; max-width: 100%; overflow-wrap: anywhere; }
+body.collectormate-contact-page .contact-email-link svg { vertical-align: middle; margin-right: 6px; }
+@media (max-width: 900px) {
+  .collectormate-page .cm-hero-grid { grid-template-columns: 1fr 1fr; gap: 28px; }
+  .collectormate-page .cm-cards { grid-template-columns: 1fr; }
+  .collectormate-page .cm-flow { grid-template-columns: 1fr 1fr; }
+}
+@media (max-width: 600px) {
+  .collectormate-page .cm-wrap { padding-inline: 20px; }
+  .collectormate-page .cm-hero { padding-block: 38px 40px; }
+  .collectormate-page .cm-hero-grid { grid-template-columns: 1fr; gap: 32px; }
+  .collectormate-page .cm-illustration { max-width: 410px; width: 100%; margin-inline: auto; padding: 28px 22px 18px; }
+  .collectormate-page .cm-section { padding-block: 40px; }
+  .collectormate-page .cm-card { padding: 22px; }
+  .collectormate-page .cm-note { padding: 18px; }
+  .collectormate-page .cm-flow { grid-template-columns: 1fr; }
+  .collectormate-page .cm-flow li { padding: 14px 18px; }
+  .collectormate-page .cm-toc { padding: 18px; }
+  .collectormate-contact { padding: 20px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .collectormate-home-card { transition: none; }
+  .collectormate-home-card:hover { transform: none; }
+}
