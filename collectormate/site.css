@@ -81,7 +81,7 @@
 .collectormate-home-card .app-card-visual::before { display: none; }
 .collectormate-home-card .app-card-name { color: #2c4032; text-shadow: none; font-family: var(--cm-font); letter-spacing: -.03em; }
 .collectormate-home-card .cm-mini-book { width: 105px; height: 145px; background: #5b7865; border: 1px solid #36523f; border-left: 9px solid #3e5948; border-radius: 4px 10px 10px 4px; box-shadow: 9px 8px 0 #c2cebc; transform: rotate(-7deg); display: grid; place-items: center; color: #f5f0e4; font: 2rem Georgia, serif; }
-body.site-home .collectormate-home-card .app-card-coming { background: #345644; color: #fff; font-family: var(--cm-font); letter-spacing: 0; font-size: .78rem; text-transform: none; left: 10px; right: auto; max-width: calc(100% - 20px); }
+body.site-home .collectormate-home-card .app-card-coming { background: #345644; color: #fff; font-family: var(--cm-font); letter-spacing: 0; font-size: .78rem; text-transform: none; left: auto; right: 10px; max-width: calc(100% - 20px); }
 body.site-home .collectormate-home-card .app-card-desc { font-family: var(--cm-font); line-height: 1.8; }
 .collectormate-contact { border: 1px solid #cabb9d; background: var(--cream); margin-top: 36px; padding: 28px; border-radius: 6px; line-height: 1.85; }
 .collectormate-contact h2 { font: 700 1.35rem/1.5 var(--cm-font); margin-bottom: 14px; }
@@ -129,8 +129,20 @@ body.collectormate-contact-page .contact-email-link svg { vertical-align: middle
 .collectormate-page .cm-screen-grid figcaption strong { display: block; color: var(--ink); margin-bottom: 8px; }
 body.site-home .collectormate-home-card .app-card-visual { background: #eddfc6; padding: 0 0 39px; }
 body.site-home .collectormate-home-card .cm-home-brand { position: absolute; top: 0; left: 0; display: block; width: 100%; height: calc(100% - 39px); object-fit: contain; }
-body.site-home .collectormate-home-card .app-card-coming { bottom: 8px; }
+body.site-home .collectormate-home-card .app-card-coming { bottom: 10px; }
 @media (max-width: 600px) {
   .collectormate-page .cm-brand-figure { width: 100%; max-width: 430px; margin-inline: auto; }
   .collectormate-page .cm-screen-grid { grid-template-columns: 1fr; gap: 32px; max-width: 340px; margin-inline: auto; }
+}
+
+/* Keep home card headings semantic without changing the shared card design. */
+body.site-home .app-card-name { margin: 0; }
+body.site-home .collectormate-home-card .cm-card-title { font: 700 1rem/1.5 var(--cm-font); color: var(--ink); margin: 0 0 10px; }
+.collectormate-page .cm-backup-scope { padding: 18px 20px; border-left: 3px solid #345644; background: #f0eee3; }
+.collectormate-page .cm-demo { display: grid; grid-template-columns: minmax(0, 300px) minmax(0, 1fr); gap: 32px; align-items: center; margin: 44px 0 0; }
+.collectormate-page .cm-demo video { display: block; width: 100%; height: auto; aspect-ratio: 374 / 812; border: 1px solid #d1c4ac; border-radius: 12px; }
+.collectormate-page .cm-demo figcaption { color: var(--ink-mid); }
+.collectormate-page .cm-demo figcaption strong { display: block; color: var(--ink); margin-bottom: 12px; }
+@media (max-width: 600px) {
+  .collectormate-page .cm-demo { grid-template-columns: 1fr; max-width: 340px; margin-inline: auto; gap: 20px; }
 }
