@@ -69,8 +69,8 @@
 <div class="page-content">
 <div class="policy-date">
 <strong>Initial Effective Date:</strong> September 28, 2026<br/>
-<strong>Revision Effective Date:</strong> November 23, 2026 — Toss mini app disclosures<br/>
-<span lang="ko">최초 시행: 2026-09-28 · 이번 개정 적용: 2026-11-23 (토스 미니앱 버전 설명 정비)</span><br/>
+<strong>Revision Effective Date:</strong> December 3, 2026 — Android planning, workout, expense, and PDF disclosures<br/>
+<span lang="ko">최초 시행: 2026-09-28 · 이번 개정 적용: 2026-12-03 (Android 여행·운동·지출·PDF 자료 처리 설명 추가)</span><br/>
 <strong>App:</strong> The Rules  · 
         <strong>Developer:</strong> TimeBorns
         (<a href="mailto:timebornsofficial@gmail.com" style="color:var(--gold-dark);">timebornsofficial@gmail.com</a>)
@@ -86,6 +86,7 @@
           The <strong>Toss mini app version (<span lang="ko">토스 미니앱 버전</span>)</strong>
           also includes travel plans, workout routines, a manually maintained expense table,
           and PDF exports. The Toss-specific descriptions below do not describe the separate Android app's feature or access terms.
+          Android versions that include travel plans, workout routines, expense tables, and PDF exports are covered separately in Sections 2.2 and 6.2.
         </p>
 <p>
 <strong>Your rule text, success records, streaks, points, achievements, and app settings
@@ -108,6 +109,12 @@
 <li>Your in-app points balance and how many rule slots you have unlocked</li>
 <li>Basic app settings</li>
 </ul>
+<p>
+          In the Android version, local records also include explicit failure outcomes and corrections,
+          rule order and schedules, achievements and trophies, notification preferences, widget mappings
+          and appearance settings, and guidance and review-prompt history. Rule and reward records are
+          stored in a local Room database; settings and widget mappings are stored in DataStore.
+        </p>
 <h3 id="toss-data">2.1 Toss Mini App Version — Additional Local Records</h3>
 <p lang="ko">
           토스 미니앱 버전의 지출정리에 직접 입력한 항목명, 금액, 결제일, 결제수단 별칭과 메모는 기기에 저장됩니다.
@@ -129,6 +136,54 @@
           The Rules does not upload this content to a TimeBorns server or provide TimeBorns cloud synchronization.
           PDF export and separate platform or advertising processing are described below.
         </p>
+<h3 id="android-data">2.2 Android Version — Additional Local Records</h3>
+<p>
+          Android versions with these tools store the following in app-private files on the device:
+        </p>
+<ul>
+<li>Travel names and dates, itinerary titles and times, notes, and completion checks.</li>
+<li>Workout routine names, exercise and rest steps, durations, and notes entered by you.</li>
+<li>Expense table names, sectors, item names, optional expected amounts, payment days, payment-method aliases, and notes entered by you.</li>
+<li>Access expiry times, remaining PDF counts for each tool, reward-processing identifiers, the date an exercise completion bonus was claimed, and PDF save-confirmation records, including the selected document's URI and size.</li>
+</ul>
+<p>
+          These records support the tools, restore their local state, check access, and prevent duplicate
+          rewards or PDF deductions. Workout execution uses the routine and timer state; it does not
+          measure your physical activity, heart rate, or other biometric data. Expense information is
+          entered manually; the app does not connect to banks or card accounts or process payments.
+        </p>
+<p>
+          The Rules does not upload this content to a TimeBorns server or provide TimeBorns cloud
+          synchronization. Android system backup may include eligible app data as described in Section 5.2.
+          User-requested PDF exports are handled separately as described in Section 6.2.
+          Advertising-provider processing remains separate and is described in Section 4.
+        </p>
+<div lang="ko">
+<h4>Android 추가 설명 — 한국어 보충 안내 (이 페이지 전체의 번역이 아닙니다)</h4>
+<p>
+          Android는 규칙과 성공·실패·정정 기록, 포인트·슬롯·업적·트로피를 기기 내 Room 데이터베이스에 저장합니다.
+          환경설정, 알림 설정, 안내·리뷰 요청 이력과 위젯 연결·표시 설정은 DataStore에 저장합니다.
+          해당 도구가 포함된 Android 버전은 다음 자료를 기기의 앱 전용 파일에 보관합니다.
+        </p>
+<ul>
+<li>여행 이름과 날짜, 일정 제목과 시각, 메모와 완료 체크.</li>
+<li>사용자가 직접 입력한 운동 루틴 이름, 운동·휴식 단계, 시간과 메모.</li>
+<li>사용자가 직접 입력한 지출정리 이름, 섹터, 항목명, 선택적으로 입력한 예상 금액, 결제일, 결제수단 별칭과 메모.</li>
+<li>이용기한, 도구별 PDF 잔여 횟수, 보상 처리 식별자, 운동 완료 보너스 수령일, 선택한 문서의 URI와 크기를 포함한 PDF 저장 확인 기록.</li>
+</ul>
+<p>
+          이 자료는 각 도구의 동작, 로컬 상태 복구, 이용권 확인, 보상과 PDF 차감의 중복 방지에 사용됩니다.
+          운동 실행은 입력한 루틴과 타이머 상태를 사용하며 실제 신체 활동, 심박수나 생체 정보를 측정하지 않습니다.
+          지출 정보는 수기로 입력하며 은행·카드 계정 연동이나 결제를 처리하지 않습니다.
+        </p>
+<p>
+          The Rules는 이 내용을 TimeBorns 서버로 업로드하거나 TimeBorns 클라우드 동기화를 제공하지 않습니다.
+          백업 가능한 앱 데이터베이스·설정·앱 전용 파일은 5.2절의 Android 시스템 백업이나 기기 이전에 포함될 수 있으며,
+          임시 캐시 파일은 일반적인 Android 자동 백업 대상에서 제외됩니다. 실제 백업은 기기와 계정 설정에 따릅니다.
+          사용자가 요청한 PDF 저장은 6.2절의 한국어 보충 안내에서 설명합니다.
+          Google Mobile Ads 등 광고 제공자의 기술·기기·광고 상호작용 정보 처리는 4절의 별도 처리입니다.
+        </p>
+</div>
 </div>
 <div class="policy-section">
 <h2>3. What the Core App Does Not Request or Store</h2>
@@ -136,8 +191,8 @@
 <li>No TimeBorns account credentials</li>
 <li>No contacts, photos, camera, microphone, or calendar access</li>
 <li>No location data</li>
-<li>No automatic access to health or biometric records; workout routines in the Toss mini app are entered by you</li>
-<li>No bank or card account credentials, automatic bank or card transaction lookup, or payment processing. The Toss mini app does store the expense information you enter, as described in Section 2.1.</li>
+<li>No automatic access to health or biometric records; workout routines in the Toss and Android versions are entered by you</li>
+<li>No bank or card account credentials, automatic bank or card transaction lookup, or payment processing. The Toss and Android versions store the expense information you enter, as described in Sections 2.1 and 2.2.</li>
 </ul>
 <p>
           The Android app requests internet and network access for advertising and may request
@@ -162,6 +217,8 @@
           information under their own privacy policies in order to provide and measure advertising.
           TimeBorns does not send your rule text, success records, streaks, or achievement data
           to an advertising provider for ad delivery.
+          The Android app does not send the travel, workout, or expense content you enter, or the contents
+          of your PDFs, to an advertising provider for ad targeting.
         </p>
 <p>
           Where the app offers a rewarded ad, watching it is voluntary. Choosing not to watch
@@ -193,7 +250,9 @@
           backup and device-transfer mechanisms. Depending on your device and Google account
           settings, Android may preserve eligible app data for backup or transfer it to another
           device. This is an operating-system service, not a TimeBorns cloud-sync service,
-          and TimeBorns does not operate or control those backups.
+          and TimeBorns does not operate or control those backups. Eligible data may include the app's local
+          databases, settings, and app-private files; temporary cache files are excluded from standard
+          Android Auto Backup.
         </p>
 </div>
 <div class="policy-section">
@@ -228,6 +287,47 @@
           according to your Android and Google backup settings. Its retention and deletion are
           controlled through those platform settings, not by TimeBorns.
         </p>
+<h3 id="android-pdf">6.2 Android Version — Expiry, Deletion, and PDF Export</h3>
+<p>
+          Travel plans, workout routines, and expense records are not automatically deleted when access
+          expires or a trip ends. You can still view and delete them. Editing requires valid access, and
+          starting a new workout requires a valid workout slot. PDF export remains subject to the separate
+          PDF counts for the selected tool.
+        </p>
+<p>
+          When you request a PDF, the app creates a temporary document from the selected travel plan,
+          saved workout routine, or expense table and writes it to the location you choose through
+          Android's system document picker. The PDF may contain your notes and manually entered expenses.
+          A selected storage provider may be local or cloud-based and handles that copy under its own
+          settings and policies.
+        </p>
+<p>
+          A PDF is a readable copy, not a backup that restores the app's records, access periods, or PDF
+          counts. Deleting a record or clearing the app's data does not delete PDFs already saved elsewhere.
+          Manage those copies through the relevant storage service. Android backup or device-transfer
+          copies are separate and remain subject to the controls described in Section 5.2.
+        </p>
+<div lang="ko">
+<h4>Android의 만료·삭제·PDF 저장 — 한국어 보충 안내</h4>
+<p>
+          여행 일정, 운동 루틴과 지출 자료는 이용기한이 만료되거나 여행이 끝나도 자동으로 삭제되지 않습니다.
+          열람과 삭제는 계속 가능하며, 편집에는 유효한 이용권이 필요합니다.
+          새 운동 실행에는 유효한 운동 보관칸이 필요합니다.
+          PDF 저장은 선택한 도구의 별도 PDF 잔여 횟수에 따릅니다.
+        </p>
+<p>
+          PDF를 요청하면 앱은 선택한 여행 일정, 저장된 운동 루틴 또는 지출정리로 임시 문서를 만들고
+          Android 시스템 저장창에서 사용자가 선택한 위치에 씁니다. PDF에는 메모와 직접 입력한 지출 정보가
+          포함될 수 있습니다. 선택한 저장 제공자는 기기 내 저장소 또는 클라우드일 수 있으며
+          해당 사본은 그 제공자의 설정과 정책에 따라 처리됩니다.
+        </p>
+<p>
+          PDF는 읽을 수 있는 사본이며 앱 자료, 이용기간이나 PDF 횟수를 복원하는 백업이 아닙니다.
+          앱의 기록이나 앱 데이터를 삭제해도 외부에 이미 저장한 PDF는 삭제되지 않습니다.
+          해당 사본은 저장 위치의 서비스에서 별도로 관리해야 합니다.
+          Android 백업·기기 이전 사본 역시 별개이며 5.2절의 제어 방식이 적용됩니다.
+        </p>
+</div>
 </div>
 <div class="policy-section">
 <h2>7. Children</h2>
@@ -246,6 +346,8 @@
 <p>
           For the Toss mini app's expired travel, workout, and expense records, viewing and
           deletion remain available; editing requires renewal as described in Section 6.1.
+          The same viewing and deletion controls are available for expired Android travel, workout, and
+          expense records, subject to the access limits described in Section 6.2.
         </p>
 <p>
           Data handled independently by Toss, Google Play, Google Mobile Ads, or Android system
