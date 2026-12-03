@@ -1,28 +1,29 @@
 <!DOCTYPE html>
+
 <html lang="en">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Dayfall — Memory Calendar for Android · TimeBorns</title>
-  <meta name="description" content="Dayfall is a local-first memory calendar for photos, places, notes, and important dates. Available on Google Play in South Korea, Japan, Taiwan, and Singapore." />
-  <link rel="canonical" href="https://timeborns.com/dayfall/" />
-  <meta property="og:title"       content="Dayfall — Memory Calendar for Android · TimeBorns" />
-  <meta property="og:description" content="A memory calendar for the days you lived. Recall photos, meaningful places, notes, and important dates with local-first storage. Now available on Google Play for Android." />
-  <meta property="og:type"        content="website" />
-  <meta property="og:url"         content="https://timeborns.com/dayfall/" />
-  <meta property="og:image"       content="https://timeborns.com/assets/images/og-dayfall.jpg" />
-  <meta property="og:image:width"  content="1200" />
-  <meta property="og:image:height" content="630" />
-  <meta property="og:site_name"    content="TimeBorns" />
-  <link rel="stylesheet" href="../style.css" />
-  <link rel="icon" href="/favicon.ico" sizes="any">
-  <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png">
-  <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png">
-  <link rel="icon" type="image/png" sizes="48x48" href="/favicon-48x48.png">
-  <link rel="icon" type="image/png" sizes="192x192" href="/favicon-192x192.png">
-  <link rel="apple-touch-icon" href="/apple-touch-icon.png">
-  <meta name="theme-color" content="#f7efe2">
-  <style>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Dayfall — Memory Calendar for Android · TimeBorns</title>
+<meta content="Dayfall is a local-first memory calendar for photos, places, notes, and important dates. Available on Google Play in South Korea, Japan, Taiwan, and Singapore." name="description"/>
+<link href="https://timeborns.com/dayfall/" rel="canonical"/>
+<meta content="Dayfall — Memory Calendar for Android · TimeBorns" property="og:title"/>
+<meta content="A memory calendar for the days you lived. Recall photos, meaningful places, notes, and important dates with local-first storage. Now available on Google Play for Android." property="og:description"/>
+<meta content="website" property="og:type"/>
+<meta content="https://timeborns.com/dayfall/" property="og:url"/>
+<meta content="https://timeborns.com/assets/images/og-dayfall.jpg" property="og:image"/>
+<meta content="1200" property="og:image:width"/>
+<meta content="630" property="og:image:height"/>
+<meta content="TimeBorns" property="og:site_name"/>
+<link href="../style.css" rel="stylesheet"/>
+<link href="/favicon.ico" rel="icon" sizes="any"/>
+<link href="/favicon-16x16.png" rel="icon" sizes="16x16" type="image/png"/>
+<link href="/favicon-32x32.png" rel="icon" sizes="32x32" type="image/png"/>
+<link href="/favicon-48x48.png" rel="icon" sizes="48x48" type="image/png"/>
+<link href="/favicon-192x192.png" rel="icon" sizes="192x192" type="image/png"/>
+<link href="/apple-touch-icon.png" rel="apple-touch-icon"/>
+<meta content="#f7efe2" name="theme-color"/>
+<style>
     /* Dayfall only: keep the shared site palette, typography and components. */
     .dayfall-page { overflow-wrap: anywhere; }
     .dayfall-page .dayfall-heading {
@@ -64,346 +65,293 @@
       .dayfall-page .features-grid { grid-template-columns: minmax(0, 1fr); }
     }
   </style>
-</head>
-<body class="dayfall-page">
-
-  <!-- NAVIGATION -->
-  <nav class="nav" role="navigation" aria-label="Main navigation">
-    <a href="../" class="nav-logo" aria-label="TimeBorns home">
-      <img src="/assets/hourglass.svg" alt="" width="26" height="40" class="brand-mark" aria-hidden="true">
-      <span class="nav-logo-text">TIMEBORNS</span>
-    </a>
-    <button class="nav-toggle" aria-label="Toggle navigation" aria-expanded="false" id="navToggle">
-      <span></span><span></span><span></span>
-    </button>
-    <ul class="nav-links" id="navLinks" role="list">
-      <li><a href="../">Home</a></li>
-      <li><a href="../#apps">Apps</a></li>
-      <li><a href="../#story">Story</a></li>
-      <li><a href="../contact/">Contact</a></li>
-    </ul>
-  </nav>
-
-  <main>
-
-    <!-- PAGE HERO -->
-    <section class="page-hero" aria-labelledby="dayfallTitle">
-      <div class="container">
-        <nav class="breadcrumb" aria-label="Breadcrumb">
-          <a href="../">TimeBorns</a>
-          <span class="breadcrumb-sep" aria-hidden="true">›</span>
-          <span>Dayfall</span>
-        </nav>
-        <span class="page-hero-eyebrow">App · Recall &amp; Reflect</span>
-        <span class="page-status-badge">Android · Available on Google Play</span>
-        <h1 class="page-hero-title" id="dayfallTitle">Dayfall</h1>
-        <p class="page-hero-sub">A memory calendar for the days you lived.</p>
-        <a class="btn btn-primary dayfall-store-link" href="https://play.google.com/store/apps/details?id=com.devstudio.dayfall">Get Dayfall on Google Play</a>
-      </div>
-    </section>
-
-    <!-- WAVE -->
-    <div class="wave-sep" aria-hidden="true">
-      <svg viewBox="0 0 1440 40" preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg">
-        <path d="M0,20 C240,40 480,0 720,20 C960,40 1200,0 1440,20 L1440,40 L0,40 Z" fill="#ece6d2"/>
-      </svg>
-    </div>
-
-    <!-- INTRO BAND -->
-    <section class="dayfall-band" aria-labelledby="dfQuestion">
-      <div class="container">
-        <div class="dayfall-intro-grid">
-          <div>
-            <h2 class="dayfall-question" id="dfQuestion" lang="ko">"그날 뭐 했지?"</h2>
-            <div class="divider-gold"></div>
-            <p class="dayfall-intro-body">
-              Dayfall helps you remember <strong>the days you have already lived</strong>
-              through photos, places you stayed, short notes, important dates,
-              and payment traces you add yourself.
-            </p>
-            <p class="dayfall-intro-body">
+<link href="/assets/site-system.css" rel="stylesheet"/><script defer="" src="/assets/site-translations.js"></script><script defer="" src="/assets/site-language.js"></script></head>
+<body class="dayfall-page site-v3" data-source-lang="en"><a class="cm-skip" data-i18n="04eb17f49528" href="#main">본문 바로가기</a>
+<!-- NAVIGATION -->
+<nav aria-label="Main navigation" class="nav" role="navigation">
+<a aria-label="TimeBorns home" class="nav-logo" href="../">
+<img alt="" aria-hidden="true" class="brand-mark" height="40" src="/assets/hourglass.svg" width="26"/>
+<span class="nav-logo-text">TIMEBORNS</span>
+</a>
+<div aria-label="Language / 언어" class="language-switch" role="group"><button aria-pressed="false" data-set-language="ko" lang="ko" type="button">한국어</button><button aria-pressed="false" data-set-language="en" lang="en" type="button">English</button></div><button aria-controls="navLinks" aria-expanded="false" aria-label="Toggle navigation" class="nav-toggle" id="navToggle">
+<span></span><span></span><span></span>
+</button>
+<ul class="nav-links" id="navLinks" role="list">
+<li data-i18n="9f0b613baabf"><a href="../">Home</a></li>
+<li data-i18n="c37a5e111f85"><a href="../#apps">Apps</a></li>
+<li data-i18n="30b2f3b2bbb6"><a href="../#story">Story</a></li>
+<li data-i18n="f14d57fc1b0b"><a href="../contact/">Contact</a></li>
+</ul>
+</nav>
+<main id="main">
+<!-- PAGE HERO -->
+<section aria-labelledby="dayfallTitle" class="page-hero">
+<div class="container">
+<nav aria-label="Breadcrumb" class="breadcrumb">
+<a href="../">TimeBorns</a>
+<span aria-hidden="true" class="breadcrumb-sep">›</span>
+<span>Dayfall</span>
+</nav>
+<span class="page-hero-eyebrow" data-i18n="cadd5fed52d5">App · Recall &amp; Reflect</span>
+<span class="page-status-badge" data-i18n="d3a4d9b03be9">Android · Available on Google Play</span>
+<h1 class="page-hero-title" id="dayfallTitle">Dayfall</h1>
+<p class="page-hero-sub" data-i18n="6e3fae029cb0">A memory calendar for the days you lived.</p>
+<a class="btn btn-primary dayfall-store-link" data-i18n="873840cbea42" href="https://play.google.com/store/apps/details?id=com.devstudio.dayfall">Get Dayfall on Google Play</a>
+</div>
+</section>
+<!-- WAVE -->
+<div aria-hidden="true" class="wave-sep">
+<svg preserveaspectratio="none" viewbox="0 0 1440 40" xmlns="http://www.w3.org/2000/svg">
+<path d="M0,20 C240,40 480,0 720,20 C960,40 1200,0 1440,20 L1440,40 L0,40 Z" fill="#ece6d2"></path>
+</svg>
+</div>
+<!-- INTRO BAND -->
+<section aria-labelledby="dfQuestion" class="dayfall-band">
+<div class="container">
+<div class="dayfall-intro-grid">
+<div>
+<h2 class="dayfall-question" data-i18n="34e8f4175af5" id="dfQuestion" lang="ko">"그날 뭐 했지?"</h2>
+<div class="divider-gold"></div>
+<p class="dayfall-intro-body" data-i18n="f9f903e7de4b">Dayfall helps you remember <strong>the days you have already lived</strong> through photos, places you stayed, short notes, important dates, and payment clues you enter, paste, or optionally record from supported app notifications.</p>
+<p class="dayfall-intro-body" data-i18n="0f7d33ce1397">
               A quiet memory calendar for looking back on your day.
               Bring back the shape of a day, in your own time.
             </p>
-          </div>
-          <div class="app-detail-visual-wrap" aria-hidden="true">
-            <div class="app-detail-visual app-detail-visual--dayfall">
-              <img src="../assets/images/app-dayfall.webp"
-                   alt=""
-                   width="540" height="720" loading="lazy"
-                   class="app-detail-art app-detail-art--dayfall">
-              <span class="app-detail-wordmark">Dayfall</span>
-            </div>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- WAVE -->
-    <div class="wave-sep" aria-hidden="true">
-      <svg viewBox="0 0 1440 40" preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg">
-        <path d="M0,20 C180,0 360,40 540,20 C720,0 900,40 1080,20 C1260,0 1440,40 1440,20 L1440,40 L0,40 Z" fill="#f5f0e4"/>
-      </svg>
-    </div>
-
-    <!-- FEATURES -->
-    <section class="section" aria-labelledby="featuresTitle" style="background:var(--parchment);">
-      <div class="container">
-        <p class="section-label">Key Features</p>
-        <h2 style="font-family:var(--font-display);font-size:1.8rem;font-weight:700;color:var(--ink);margin-bottom:8px;" id="featuresTitle">
+</div>
+<div class="app-detail-visual-wrap"><figure class="brand-detail"><img alt="" height="720" loading="lazy" src="/assets/images/app-dayfall.webp" width="540"/><figcaption data-i18n="27b8321f8b51">브랜드 삽화 · 실제 앱 화면이 아닙니다.</figcaption></figure></div>
+</div>
+</div>
+</section><section class="section screen-section"><div class="container"><p class="section-label">Android</p><h2 data-i18n="402fb8cf7543">Dayfall 화면 살펴보기</h2><p data-i18n="5f58de5270ee">현재 공식 Google Play 소개에 공개된 홍보 이미지입니다. 앱 화면을 포함하며, 이번 작업의 실기기 촬영이나 최신 버전의 모든 동작을 검증한 자료는 아닙니다.</p><div class="store-gallery"><figure><img alt="Dayfall 공식 Google Play 소개 이미지 1" data-alt-en="Dayfall official Google Play promotional image 1" data-alt-ko="Dayfall 공식 Google Play 소개 이미지 1" height="1280" loading="lazy" src="/assets/images/series-20261202/dayfall-store-1.webp" width="720"/><figcaption data-i18n="1534fcda8586">Google Play · Dayfall · 1</figcaption></figure><figure><img alt="Dayfall 공식 Google Play 소개 이미지 2" data-alt-en="Dayfall official Google Play promotional image 2" data-alt-ko="Dayfall 공식 Google Play 소개 이미지 2" height="1280" loading="lazy" src="/assets/images/series-20261202/dayfall-store-2.webp" width="720"/><figcaption data-i18n="a03b07ada641">Google Play · Dayfall · 2</figcaption></figure></div></div></section>
+<!-- WAVE -->
+<div aria-hidden="true" class="wave-sep">
+<svg preserveaspectratio="none" viewbox="0 0 1440 40" xmlns="http://www.w3.org/2000/svg">
+<path d="M0,20 C180,0 360,40 540,20 C720,0 900,40 1080,20 C1260,0 1440,40 1440,20 L1440,40 L0,40 Z" fill="#f5f0e4"></path>
+</svg>
+</div>
+<!-- FEATURES -->
+<section aria-labelledby="featuresTitle" class="section" style="background:var(--parchment);">
+<div class="container">
+<p class="section-label" data-i18n="1d4105a0707d">Key Features</p>
+<h2 data-i18n="b512c7297787" id="featuresTitle" style="font-family:var(--font-display);font-size:1.8rem;font-weight:700;color:var(--ink);margin-bottom:8px;">
           The clues that bring a day back to life
         </h2>
-        <div class="divider-gold"></div>
-
-        <div class="features-grid">
-          <div class="feature-card">
-            <h3>📸 Representative Photo</h3>
-            <p>Choose one photo to help bring a day back. Dayfall keeps an optimized, app-managed local copy.</p>
-          </div>
-          <div class="feature-card">
-            <h3>📍 Meaningful Places</h3>
-            <p>Recall places where you stayed for a while. Place records focus on significant stays, without storing a continuous travel route.</p>
-          </div>
-          <div class="feature-card">
-            <h3>✍️ Short Notes</h3>
-            <p>Leave a small note for the moments worth remembering.</p>
-          </div>
-          <div class="feature-card">
-            <h3>💳 Payment Traces</h3>
-            <p>Add payment clues yourself, by typing or pasting text. No bank or card account connection and no automatic SMS access.</p>
-          </div>
-          <div class="feature-card">
-            <h3>📅 Events &amp; Anniversaries</h3>
-            <p>Record birthdays, anniversaries, appointments, and other important dates — with local reminders.</p>
-          </div>
-          <div class="feature-card">
-            <h3>🏡 Home Widgets</h3>
-            <p>Calendar, Today, and Upcoming bring your days and important dates to your home screen.</p>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- ADDITIONAL FEATURES -->
-    <section class="dayfall-band section" aria-labelledby="moreTitle">
-      <div class="container">
-        <p class="section-label">Additional Features</p>
-        <h2 class="dayfall-heading" id="moreTitle">More ways to remember</h2>
-        <div class="divider-gold"></div>
-        <div class="features-grid dayfall-more">
-          <div class="feature-card">
-            <h3>Backup &amp; Restore</h3>
-            <p>Create a backup file encrypted with a password you choose, then choose where to save it. Use your file and password to restore your memories.</p>
-          </div>
-          <div class="feature-card">
-            <h3>Memory Card</h3>
-            <p>Turn a day's memories into a card to save or share. If you choose to create a card, a rewarded ad is requested after your confirmation. The card opens after the ad reward is confirmed.</p>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- PRIVACY BY DESIGN -->
-    <section class="dayfall-band section" aria-labelledby="privacyPhilosTitle">
-      <div class="container">
-        <p class="section-label">Privacy by Design</p>
-        <h2 style="font-family:var(--font-display);font-size:1.8rem;font-weight:700;color:var(--ink);margin-bottom:16px;" id="privacyPhilosTitle">
+<div class="divider-gold"></div>
+<div class="features-grid">
+<div class="feature-card">
+<h3 data-i18n="7488b2309bf8">📸 Representative Photo</h3>
+<p data-i18n="6752fd83fbc4">Choose one photo to help bring a day back. Dayfall keeps an optimized, app-managed local copy.</p>
+</div>
+<div class="feature-card">
+<h3 data-i18n="03a27d67409b">📍 Meaningful Places</h3>
+<p data-i18n="26a038938238">Recall places where you stayed for a while. Place records focus on significant stays, without storing a continuous travel route.</p>
+</div>
+<div class="feature-card">
+<h3 data-i18n="76d26c5672b3">✍️ Short Notes</h3>
+<p data-i18n="8cb907cc1935">Leave a small note for the moments worth remembering.</p>
+</div>
+<div class="feature-card">
+<h3 data-i18n="35701efcadd1">💳 Payment Traces</h3>
+<p data-i18n="863b4fad8177">Type or paste payment clues, or opt in to supported card and bank app notifications. Automatic recording is off by default: turn it on in Dayfall Settings and separately grant Android notification access. Recognition depends on the app, format and available information; not every payment or cancellation is captured. No bank account connection, transaction-history lookup, payment processing or automatic SMS access.</p>
+</div>
+<div class="feature-card">
+<h3 data-i18n="5bcf3633950d">📅 Events &amp; Anniversaries</h3>
+<p data-i18n="5af885f96129">Record birthdays, anniversaries, appointments, and other important dates — with local reminders.</p>
+</div>
+<div class="feature-card">
+<h3 data-i18n="4fe6037a0ab9">🏡 Home Widgets</h3>
+<p data-i18n="6ea9dbc9cb78">Calendar, Today, and Upcoming bring your days and important dates to your home screen.</p>
+</div>
+</div>
+</div>
+</section>
+<!-- ADDITIONAL FEATURES -->
+<section aria-labelledby="moreTitle" class="dayfall-band section">
+<div class="container">
+<p class="section-label" data-i18n="7c51c8126422">Additional Features</p>
+<h2 class="dayfall-heading" data-i18n="6f1e7052251c" id="moreTitle">More ways to remember</h2>
+<div class="divider-gold"></div>
+<div class="features-grid dayfall-more">
+<div class="feature-card">
+<h3 data-i18n="1b1fc23e4680">Backup &amp; Restore</h3>
+<p data-i18n="424ea149bafe">Create a backup file encrypted with a password you choose, then choose where to save it. Use your file and password to restore your memories.</p>
+</div>
+<div class="feature-card">
+<h3 data-i18n="1c04d885876b">Memory Card</h3>
+<p data-i18n="878e50c63002">Turn a day's memories into a card to save or share. If you choose to create a card, a rewarded ad is requested after your confirmation. The card opens after the ad reward is confirmed.</p>
+</div>
+</div>
+</div>
+</section>
+<!-- PRIVACY BY DESIGN -->
+<section aria-labelledby="privacyPhilosTitle" class="dayfall-band section">
+<div class="container">
+<p class="section-label" data-i18n="51702bfef6ad">Privacy by Design</p>
+<h2 data-i18n="8ea81dd13c40" id="privacyPhilosTitle" style="font-family:var(--font-display);font-size:1.8rem;font-weight:700;color:var(--ink);margin-bottom:16px;">
           Your memories belong to you.
         </h2>
-        <div class="divider-gold"></div>
-        <p style="font-size:1rem;color:var(--ink-mid);line-height:1.9;margin-bottom:28px;max-width:640px;">
+<div class="divider-gold"></div>
+<p data-i18n="f449c201969e" style="font-size:1rem;color:var(--ink-mid);line-height:1.9;margin-bottom:28px;max-width:640px;">
           Dayfall stores your memories locally and does not require a TimeBorns account
           or provide a TimeBorns cloud sync service. Device-to-device transfer, advertising,
           and place-name services are separate, as described in our Privacy Policy.
         </p>
-
-        <div class="privacy-badges" role="list">
-          <div class="badge" role="listitem">
-            <span aria-hidden="true">🚫</span> No TimeBorns account
+<div class="privacy-badges" role="list">
+<div class="badge" data-en="No TimeBorns account" data-ko="TimeBorns 계정 없음" role="listitem">
+<span aria-hidden="true">🚫</span> No TimeBorns account
           </div>
-          <div class="badge" role="listitem">
-            <span aria-hidden="true">☁️</span> No TimeBorns cloud sync
+<div class="badge" data-en="No TimeBorns cloud sync" data-ko="TimeBorns 클라우드 동기화 없음" role="listitem">
+<span aria-hidden="true">☁️</span> No TimeBorns cloud sync
           </div>
-          <div class="badge" role="listitem">
-            <span aria-hidden="true">📱</span> Local-first memory storage
+<div class="badge" data-en="Local-first memory storage" data-ko="기기 우선 기억 저장" role="listitem">
+<span aria-hidden="true">📱</span> Local-first memory storage
           </div>
-          <div class="badge" role="listitem">
-            <span aria-hidden="true">💳</span> No bank API connection
+<div class="badge" data-en="No bank API connection" data-ko="은행 API 연결 없음" role="listitem">
+<span aria-hidden="true">💳</span> No bank API connection
           </div>
-          <div class="badge" role="listitem">
-            <span aria-hidden="true">📍</span> No continuous route logging
+<div class="badge" data-en="No continuous route logging" data-ko="연속 이동 경로 저장 없음" role="listitem">
+<span aria-hidden="true">📍</span> No continuous route logging
           </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- PERMISSIONS -->
-    <section class="section" aria-labelledby="permsTitle" style="background:var(--parchment);">
-      <div class="container">
-        <p class="section-label">App Permissions</p>
-        <h2 style="font-family:var(--font-display);font-size:1.8rem;font-weight:700;color:var(--ink);margin-bottom:8px;" id="permsTitle">
+</div>
+</div>
+</section>
+<!-- PERMISSIONS -->
+<section aria-labelledby="permsTitle" class="section" style="background:var(--parchment);">
+<div class="container">
+<p class="section-label" data-i18n="f434b6f23592">App Permissions</p>
+<h2 data-i18n="d41b24b4ddb2" id="permsTitle" style="font-family:var(--font-display);font-size:1.8rem;font-weight:700;color:var(--ink);margin-bottom:8px;">
           What we ask for, and why
         </h2>
-        <div class="divider-gold"></div>
-        <p style="font-size:0.95rem;color:var(--ink-mid);margin-bottom:28px;">
+<div class="divider-gold"></div>
+<p data-i18n="51eb6442f964" style="font-size:0.95rem;color:var(--ink-mid);margin-bottom:28px;">
           Choose which permissions to allow for photos, place memories, and local reminders.
         </p>
-
-        <div class="permission-cards">
-          <div class="permission-card">
-            <h3>📸 Photos</h3>
-            <p>
+<div class="permission-cards">
+<div class="permission-card">
+<h3 data-i18n="e6e9795ee401">📸 Photos</h3>
+<p data-i18n="9893069c4252">
               For selecting a representative photo and finding photo-based memory cues.
               Library access is requested on first use of the photo feature.
               Where supported, manual selection through the system photo picker remains
               available with selected-photo access or after declining library access.
             </p>
-          </div>
-          <div class="permission-card">
-            <h3>📍 Location, including background location</h3>
-            <p>
-              With your permission, Dayfall uses location in the background to remember
-              meaningful places where you stayed, even when the app is closed or not in use.
-              It records significant stays of roughly 15 minutes or more,
-              without storing a continuous travel route.
-            </p>
-            <p>
+</div>
+<div class="permission-card">
+<h3 data-i18n="26c18961794d">📍 Location, including background location</h3>
+<p data-i18n="80d983294dcc">With your permission, Dayfall uses background location to remember meaningful stays even when the app is closed or not in use. A stay needs roughly 10 minutes of usable observations within about 100 metres: five minutes of observation followed by about five more minutes and a fresh in-area reading. Elapsed time alone is not enough. Continuous travel routes are not stored.</p>
+<p data-i18n="e1d3f89d7d8f">
               Android's geocoding service helps turn coordinates into approximate place names
               and may use network services. Location accuracy and availability vary by device
               and system settings.
             </p>
-          </div>
-          <div class="permission-card">
-            <h3>🔔 Notifications</h3>
-            <p>
+</div>
+<div class="permission-card">
+<h3 data-i18n="209f1f8c24ca">🔔 Notifications</h3>
+<p data-i18n="91c9db18dcb5">
               For local reminders about birthdays, anniversaries, events you add,
               and gentle prompts to look back on your day. These reminders are scheduled on your device.
             </p>
-          </div>
-        </div>
-        <p class="dayfall-copy">Battery optimization settings may affect background place detection and reminder delivery.</p>
-      </div>
-    </section>
-
-    <!-- LIMITATIONS -->
-    <section class="dayfall-band section" aria-labelledby="limitsTitle">
-      <div class="container">
-        <p class="section-label">Honest Limitations</p>
-        <h2 style="font-family:var(--font-display);font-size:1.8rem;font-weight:700;color:var(--ink);margin-bottom:8px;" id="limitsTitle">
+</div>
+<div class="permission-card"><h3 data-i18n="6d35e48e3f8a">Payment notification access · Optional</h3><p data-i18n="d56cf12e147e">Off by default. To use it, enable automatic payment recording in Dayfall Settings and grant Android notification access separately. This is different from permission to show Dayfall reminders. Android grants broader access, while Dayfall filters for supported card and bank apps and eligible payment notices. Recognition can miss or misread payments and cancellations.</p><p data-i18n="3c5b5540b436">It does not connect bank accounts, retrieve full transaction histories, process payments or read your SMS inbox. See the <a href="./privacy/">Privacy Policy</a> for processing, storage and deletion details.</p></div></div>
+<p class="dayfall-copy" data-i18n="568b76e3d5d3">Battery optimization settings may affect background place detection and reminder delivery.</p>
+</div>
+</section>
+<!-- LIMITATIONS -->
+<section aria-labelledby="limitsTitle" class="dayfall-band section">
+<div class="container">
+<p class="section-label" data-i18n="a288fdcf3b95">Honest Limitations</p>
+<h2 data-i18n="aa7f0b0ef655" id="limitsTitle" style="font-family:var(--font-display);font-size:1.8rem;font-weight:700;color:var(--ink);margin-bottom:8px;">
           What Dayfall does not do
         </h2>
-        <div class="divider-gold"></div>
-        <p style="font-size:0.95rem;color:var(--ink-mid);margin-bottom:20px;line-height:1.85;">
+<div class="divider-gold"></div>
+<p data-i18n="6c718bfbced3" style="font-size:0.95rem;color:var(--ink-mid);margin-bottom:20px;line-height:1.85;">
           Dayfall is a tool to help you recall memories — not a system that records everything perfectly.
         </p>
-
-        <ul class="caveat-list">
-          <li>Location accuracy varies depending on device conditions, OS policy, battery optimization, and GPS environment.</li>
-          <li>Place names may identify a neighborhood or district rather than a precise venue.</li>
-          <li>Place detection and local reminders may be delayed or missed because of permissions, battery restrictions, or system settings.</li>
-          <li>Keep your encrypted backup file and password safe. Dayfall excludes locally stored memory records from Android automatic cloud backup. Device-to-device transfer may be available on supported Android versions and devices, depending on system settings and the transfer method; it does not replace your manual backup.</li>
-          <li>Complete recording, backup, and recovery are not guaranteed.</li>
-        </ul>
-
-        <div class="notice-box">
-          <p>
-            <strong>Your choices matter:</strong> Saving or sharing a Memory Card and choosing
+<ul class="caveat-list">
+<li data-i18n="83ef819fb270">Location accuracy varies depending on device conditions, OS policy, battery optimization, and GPS environment.</li>
+<li data-i18n="1b221d0f8eeb">Place names may identify a neighborhood or district rather than a precise venue.</li>
+<li data-i18n="14bb6c9c3802">Place detection and local reminders may be delayed or missed because of permissions, battery restrictions, or system settings.</li>
+<li data-i18n="080f427976e7">Keep your encrypted backup file and password safe. Dayfall excludes locally stored memory records from Android automatic cloud backup. Device-to-device transfer may be available on supported Android versions and devices, depending on system settings and the transfer method; it does not replace your manual backup.</li>
+<li data-i18n="bb232abf55d2">Complete recording, backup, and recovery are not guaranteed.</li>
+</ul>
+<div class="notice-box">
+<p data-i18n="6fb933dfecdc">
+<strong>Your choices matter:</strong> Saving or sharing a Memory Card and choosing
             a backup destination can place copies outside Dayfall. Review the Privacy Policy
             for Android backup rules, device transfer, and third-party service processing.
           </p>
-        </div>
-      </div>
-    </section>
-
-    <!-- GET DAYFALL -->
-    <section class="section" aria-labelledby="dayfallGet" style="background:var(--parchment);">
-      <div class="container">
-        <p class="section-label">Get Dayfall</p>
-        <h2 class="dayfall-heading" id="dayfallGet">Available on Google Play</h2>
-        <div class="divider-gold"></div>
-        <article class="platform-card dayfall-get">
-          <span class="platform-type">Android</span>
-          <h3>Dayfall for Android</h3>
-          <p>A memory calendar for the days you lived, now available on Google Play.</p>
-          <p>Available in South Korea, Japan, Taiwan, and Singapore.</p>
-          <a class="btn btn-primary dayfall-store-link" href="https://play.google.com/store/apps/details?id=com.devstudio.dayfall">Get Dayfall on Google Play</a>
-        </article>
-        <p class="dayfall-copy" style="margin-top:24px;">An iOS version has not been released.</p>
-        <p class="dayfall-copy">
+</div>
+</div>
+</section>
+<!-- GET DAYFALL -->
+<section aria-labelledby="dayfallGet" class="section" style="background:var(--parchment);">
+<div class="container">
+<p class="section-label" data-i18n="c169ea3be03b">Get Dayfall</p>
+<h2 class="dayfall-heading" data-i18n="e9c8cc62eaf8" id="dayfallGet">Available on Google Play</h2>
+<div class="divider-gold"></div>
+<article class="platform-card dayfall-get">
+<span class="platform-type">Android</span>
+<h3 data-i18n="a4352f7ddd0a">Dayfall for Android</h3>
+<p data-i18n="3ba4a9a70dd1">A memory calendar for the days you lived, now available on Google Play.</p>
+<p data-i18n="eab2f2974674">Available in South Korea, Japan, Taiwan, and Singapore.</p>
+<a class="btn btn-primary dayfall-store-link" data-i18n="873840cbea42" href="https://play.google.com/store/apps/details?id=com.devstudio.dayfall">Get Dayfall on Google Play</a>
+</article>
+<p class="dayfall-copy" data-i18n="2772254c55f5" style="margin-top:24px;">An iOS version has not been released.</p>
+<p class="dayfall-copy" data-i18n="fef4c424b879">
           App language support: 9 languages across 10 app locales — Korean, English, Japanese,
           Chinese (Simplified and Traditional), Vietnamese, Spanish, French, German, and Indonesian.
           Language support is separate from release availability; traveling does not change
           your chosen app language based on GPS location.
         </p>
-      </div>
-    </section>
-
-    <!-- POLICY LINKS -->
-    <section class="section" style="background:var(--parchment);padding-bottom:80px;">
-      <div class="container">
-        <div class="policy-links-box">
-          <p>Dayfall Policy Documents</p>
-          <a href="./privacy/" class="policy-link-btn">Privacy Policy</a>
-          <a href="./terms/" class="policy-link-btn">Terms of Service</a>
-          <a href="../contact/" class="policy-link-btn">Contact Us</a>
-        </div>
-      </div>
-    </section>
-
-  </main>
-
-  <!-- FOOTER -->
-  <footer class="footer" role="contentinfo">
-    <div class="container">
-      <div class="footer-inner">
-        <div class="footer-logo">
-          <img src="/assets/hourglass.svg" alt="" width="22" height="34" class="brand-mark" aria-hidden="true">
-          <span class="footer-name">TIMEBORNS</span>
-          <span class="footer-tagline">Born through time.</span>
-        </div>
-        <nav class="footer-links" aria-label="Footer links">
-          <a href="mailto:timebornsofficial@gmail.com" class="footer-link">
-            <svg class="footer-icon" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
-              <rect x="1" y="3" width="14" height="10" rx="2" stroke="currentColor" stroke-width="1.3"/>
-              <path d="M1.5 4L8 9.5L14.5 4" stroke="currentColor" stroke-width="1.3"/>
-            </svg>
+</div>
+</section>
+<!-- POLICY LINKS -->
+<section class="section" style="background:var(--parchment);padding-bottom:80px;">
+<div class="container">
+<div class="policy-links-box">
+<p data-i18n="b7fd8c6d82e2">Dayfall Policy Documents</p>
+<a class="policy-link-btn" data-i18n="506ff3946215" href="./privacy/">Privacy Policy</a>
+<a class="policy-link-btn" data-i18n="4afa55bf7aec" href="./terms/">Terms of Service</a>
+<a class="policy-link-btn" data-i18n="98b67063cf8e" href="../contact/">Contact Us</a>
+</div>
+</div>
+</section>
+</main>
+<!-- FOOTER -->
+<footer class="footer" role="contentinfo">
+<div class="container">
+<div class="footer-inner">
+<div class="footer-logo">
+<img alt="" aria-hidden="true" class="brand-mark" height="34" src="/assets/hourglass.svg" width="22"/>
+<span class="footer-name">TIMEBORNS</span>
+<span class="footer-tagline">Born through time.</span>
+</div>
+<nav aria-label="Footer links" class="footer-links">
+<a class="footer-link" href="mailto:timebornsofficial@gmail.com">
+<svg aria-hidden="true" class="footer-icon" fill="none" viewbox="0 0 16 16" xmlns="http://www.w3.org/2000/svg">
+<rect height="10" rx="2" stroke="currentColor" stroke-width="1.3" width="14" x="1" y="3"></rect>
+<path d="M1.5 4L8 9.5L14.5 4" stroke="currentColor" stroke-width="1.3"></path>
+</svg>
             timebornsofficial@gmail.com
           </a>
-          <a href="https://timeborns.com" class="footer-link">
-            <svg class="footer-icon" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
-              <circle cx="8" cy="8" r="6.5" stroke="currentColor" stroke-width="1.3"/>
-              <path d="M1.5 8 Q5 4 8 8 Q11 12 14.5 8" stroke="currentColor" stroke-width="1.3" fill="none"/>
-              <line x1="8" y1="1.5" x2="8" y2="14.5" stroke="currentColor" stroke-width="1.3"/>
-            </svg>
+<a class="footer-link" href="https://timeborns.com">
+<svg aria-hidden="true" class="footer-icon" fill="none" viewbox="0 0 16 16" xmlns="http://www.w3.org/2000/svg">
+<circle cx="8" cy="8" r="6.5" stroke="currentColor" stroke-width="1.3"></circle>
+<path d="M1.5 8 Q5 4 8 8 Q11 12 14.5 8" fill="none" stroke="currentColor" stroke-width="1.3"></path>
+<line stroke="currentColor" stroke-width="1.3" x1="8" x2="8" y1="1.5" y2="14.5"></line>
+</svg>
             timeborns.com
           </a>
-        </nav>
-      </div>
-      <div class="footer-bottom">
-        <p>&copy; 2026 TimeBorns. All rights reserved. &nbsp;|&nbsp;
-          <a href="../the-rules/">The Rules</a> &nbsp;·&nbsp;
-          <a href="./privacy/">Privacy Policy</a> &nbsp;·&nbsp;
-          <a href="./terms/">Terms of Service</a> &nbsp;·&nbsp;
+</nav>
+</div>
+<div class="footer-bottom">
+<p data-i18n="3c723c82829d">© 2026 TimeBorns. All rights reserved.  | 
+          <a href="../the-rules/">The Rules</a>  · 
+          <a href="./privacy/">Privacy Policy</a>  · 
+          <a href="./terms/">Terms of Service</a>  · 
           <a href="../contact/">Contact</a>
-        </p>
-      </div>
-    </div>
-  </footer>
-
-  <script>
-    const toggle = document.getElementById('navToggle');
-    const links  = document.getElementById('navLinks');
-    toggle.addEventListener('click', () => {
-      const open = links.classList.toggle('open');
-      toggle.setAttribute('aria-expanded', open);
-    });
-    links.querySelectorAll('a').forEach(a => {
-      a.addEventListener('click', () => {
-        links.classList.remove('open');
-        toggle.setAttribute('aria-expanded', 'false');
-      });
-    });
-  </script>
-
+</p>
+</div>
+</div>
+</footer>
 </body>
 </html>
