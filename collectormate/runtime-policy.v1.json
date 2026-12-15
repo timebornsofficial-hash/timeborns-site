@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "revision": 2,
-  "updatedAt": "2026-12-01T12:25:29Z",
+  "revision": 3,
+  "updatedAt": "2026-12-15T12:54:03Z",
   "cacheMaxAgeSeconds": 900,
   "externalImages": {
     "enabled": true,
@@ -11,5 +11,18 @@
     ],
     "blockedCardIds": [],
     "blockedImageIds": []
+  },
+  "games": {
+    "onepiece": {
+      "externalImages": {
+        "enabled": true,
+        "allowedHosts": [
+          "optcgapi.com"
+        ],
+        "blockedCardIds": [],
+        "blockedPrintingIds": [],
+        "blockedImageRefs": []
+      }
+    }
   }
 }
