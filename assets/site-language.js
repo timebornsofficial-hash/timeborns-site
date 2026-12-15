@@ -32,7 +32,7 @@
   };
   const titles = {
     '/': {ko:'TimeBorns — 매일의 작은 순간을 위한 앱',en:'TimeBorns — Born through time.'},
-    '/dayfall/': {ko:'Dayfall — 지나간 하루를 기억하는 캘린더 · TimeBorns',en:'Dayfall — Memory Calendar for Android · TimeBorns'},
+    '/dayfall/': {ko:'Dayfall — 지나간 하루를 기억하는 캘린더 · TimeBorns',en:'Dayfall — Memory Calendar on Android and Toss · TimeBorns'},
     '/the-rules/': {ko:'The Rules — 나만의 규칙 · Android & Toss · TimeBorns',en:'The Rules — Your own rules · Android & Toss · TimeBorns'},
     '/collectormate/': {ko:'컬렉터메이트 · 좋아하는 것을 위한 자리 — TimeBorns',en:'CollectorMate · A place for what you love — TimeBorns'},
     '/collectormate/guide/': {ko:'컬렉터메이트 사용 설명서 — TimeBorns',en:'CollectorMate user guide — TimeBorns'},
