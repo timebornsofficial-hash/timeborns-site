@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>운세쿠지 개인정보 처리 안내 — TimeBorns</title>
+  <meta name="description" content="운세쿠지의 기기 소장본, 토스 익명 인증, 서버의 임시 전달 기록과 삭제·문의 방법을 안내합니다.">
+  <link rel="canonical" href="https://timeborns.com/fortunecookie/privacy/">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="TimeBorns">
+  <meta property="og:locale" content="ko_KR">
+  <meta property="og:url" content="https://timeborns.com/fortunecookie/privacy/">
+  <meta property="og:title" content="운세쿠지 개인정보 처리 안내 — TimeBorns">
+  <meta property="og:description" content="운세쿠지의 기기 소장본, 토스 익명 인증, 서버의 임시 전달 기록과 삭제·문의 방법을 안내합니다.">
+  <meta property="og:image" content="https://timeborns.com/assets/images/fortune-kuji/fox-1280.webp">
+  <meta property="og:image:width" content="1280">
+  <meta property="og:image:height" content="960">
+  <meta property="og:image:alt" content="노을 아래에서 운세 봉투를 물고 쿠지판 옆에 선 흰 여우">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:image" content="https://timeborns.com/assets/images/fortune-kuji/fox-1280.webp">
+  <link rel="icon" href="/favicon.ico">
+  <link rel="stylesheet" href="/style.css">
+  <link rel="stylesheet" href="/collectormate/site.css">
+  <link rel="stylesheet" href="/assets/site-system.css">
+  <link rel="stylesheet" href="/fortunecookie/site.css">
+  <script defer src="/assets/site-translations.js"></script>
+  <script defer src="/assets/site-language.js"></script>
+</head>
+<body class="site-v3 collectormate-page fortune-page" data-source-lang="ko" data-policy-source="ko">
+  <a class="cm-skip" href="#main" data-i18n="04eb17f49528">본문 바로가기</a>
+  <nav class="nav" aria-label="주 메뉴">
+    <a class="nav-logo" href="/" aria-label="TimeBorns 홈페이지"><img src="/assets/hourglass.svg" width="26" height="40" alt=""><span class="nav-logo-text">TIMEBORNS</span></a>
+    <div class="language-switch" role="group" aria-label="한국어 / English">
+      <button type="button" data-set-language="ko" aria-pressed="true" lang="ko">한국어</button>
+      <button type="button" data-set-language="en" aria-pressed="false" lang="en">English</button>
+    </div>
+    <button type="button" class="nav-toggle" id="navToggle" aria-label="메뉴 열기·닫기" aria-controls="navLinks" aria-expanded="false"><span></span><span></span><span></span></button>
+    <ul class="nav-links" id="navLinks"><li><a data-ko="앱 소개" data-en="Overview" href="/fortunecookie/">앱 소개</a></li>
+<li><a data-ko="사용 가이드" data-en="Guide" href="/fortunecookie/guide/">사용 가이드</a></li>
+<li><a data-ko="고객지원" data-en="Support" href="/fortunecookie/support/">고객지원</a></li></ul>
+  </nav>
+  <main id="main" lang="ko">
+<aside class="policy-language-note" role="note"><p data-ko="이 문서는 한국어 원문으로 제공됩니다." data-en="This document is provided in its original Korean.">이 문서는 한국어 원문으로 제공됩니다.</p></aside>
+<header class="cm-hero"><div class="cm-wrap cm-narrow">
+<p class="cm-eyebrow">운세쿠지 · TimeBorns</p><h1>운세쿠지 개인정보 처리 안내</h1><p class="cm-lead">2026년 12월 15일 게시 · 출시 준비 단계에서 확인한 데이터 처리 안내입니다. 정식 개인정보처리방침의 시행일은 별도로 공지합니다.</p>
+</div></header><div class="cm-wrap cm-narrow">
+<section class="cm-section cm-prose" id="device"><h2>기기에 남는 운세북</h2>
+<p>소장 카드와 글귀, 즐겨찾기, 수집률은 이용 중인 기기에서 관리합니다. 다른 기기로 자동 이전되지 않습니다. 기기 변경 또는 앱 데이터 삭제 시 소장 기록이 사라질 수 있으며 복원은 지원하지 않습니다.</p></section>
+<section class="cm-section cm-prose" id="server"><h2>서버가 처리하는 정보와 목적</h2>
+<p>TimeBorns는 토스가 발급한 인증 코드를 토스의 익명 식별키로 교환합니다. 서버에는 서비스 전용으로 변환한 식별값, 내부 이용자 번호와 생성 시각을 보관하고, 기기의 요청이 같은 이용자의 것인지 확인합니다. 이름이나 전화번호로 운세북을 만들지 않습니다. 서명된 접속 자격의 유효시간은 발급 후 30분입니다.</p><p>Cloudflare Workers에서 요청을 처리하고 D1에 개인판·공유판 진행 상태, 개봉 권한, 코인 사용 내역과 중복 차감 방지 기록을 보관합니다. 카드가 확정된 뒤 기기 저장이 끝나지 않았을 때에는 같은 결과를 다시 전달하기 위해 카드와 글귀를 임시로 보관합니다. 저장 확인을 받으면 전달용 내용은 지우고 중복 처리를 막는 최소 기록만 남깁니다.</p></section>
+<section class="cm-section cm-prose" id="retention"><h2>서버 기록은 언제 정리하나요?</h2>
+<ul><li><strong>미저장 결과</strong>는 개봉 확정 시점부터 90일이 지나면 정리 대상이 됩니다. 이전 저장 방식에서 옮긴 미저장 기록은 기기 저장 확인 전까지 이 자동 정리에서 제외됩니다.</li><li><strong>저장 확인 기록</strong>은 확인 후 7일이 지나면 정리합니다. 공유판에서는 판이 닫힌 뒤에도 적어도 하루가 지나야 합니다.</li><li><strong>닫힌 판</strong>은 닫힌 시점부터 개인판은 7일, 공유판은 30일 뒤 정리 대상이 됩니다. 공유판에 미저장 결과나 유효한 개봉이 남아 있으면 해당 판의 정리를 미룹니다.</li><li><strong>코인 원장</strong>은 사용일을 한국시간으로 계산해 31일이 지난 기록부터, 입장·개봉 권한은 해당 권한 만료 후 하루가 지난 기록부터 정리합니다.</li><li><strong>이용자 식별 기록</strong>에는 위와 같은 자동 만료가 적용되지 않습니다. 본인의 서버 기록 삭제를 요청할 수 있습니다.</li></ul><p>정리 작업은 매일 한국시간 오전 3시 30분에 실행하도록 설정되어 있습니다. 한 번에 처리할 수 있는 양을 넘으면 남은 기록은 다음 정리 대상으로 이어집니다.</p></section>
+<section class="cm-section cm-prose" id="rights"><h2>기기 삭제와 서버 삭제</h2>
+<p>기기에 남은 운세북은 앱 데이터를 지우면 사라질 수 있습니다. 앱 데이터 삭제만으로 서버의 진행·코인 기록이 함께 지워지지는 않습니다. 서버 기록의 열람·정정·삭제·처리정지는 TimeBorns에 요청해 주세요. 요청자를 확인한 뒤 가능한 조치와 결과를 안내합니다. 이용자 또는 법정대리인은 아래 연락처로 절차를 문의할 수 있습니다.</p><p>본인의 서버 기록을 삭제하면 해당 식별 기록, 개인판, 코인·개봉·카드 전달 기록을 삭제합니다. 다른 이용자가 함께 쓰는 판의 소진 표시는 유지됩니다. TimeBorns는 기기에만 남은 소장본을 원격으로 삭제할 수 없습니다.</p></section>
+<section class="cm-section cm-prose" id="providers">
+<h2>토스 인증과 Cloudflare 서버</h2>
+<p>토스(비바리퍼블리카)는 미니앱을 제공하고, TimeBorns 서버가 인증 코드를 보내면 서비스용 익명 식별키를 돌려줍니다. 토스에 소장한 카드 목록이나 즐겨찾기를 인증 정보로 보내지 않습니다.</p>
+<p>TimeBorns는 운세쿠지의 요청 처리와 서버 데이터 보관을 위해 Cloudflare의 Workers와 D1을 사용합니다. 과도한 요청을 제한할 때는 접속 IP 주소를 사용합니다. 공개용과 테스트용 저장 영역은 분리합니다. 현재 D1 설정에는 보관 국가를 특정하는 제한이 지정되어 있지 않습니다. <a href="https://www.cloudflare.com/cloudflare-customer-dpa/">Cloudflare의 고객 데이터 처리 약정</a>에서 고객을 대신해 처리하는 데이터의 범위와 보호조치를 확인할 수 있습니다.</p>
+</section>
+<section class="cm-section cm-prose" id="diagnostics">
+<h2>접속·오류 로그와 서버 복구 이력</h2>
+<p>장애를 진단하기 위해 요청 시각, 요청 경로의 유형, 처리 단계, 응답 상태와 오류 코드 등을 기록합니다. 개별 호출의 자동 로그와 실행 추적은 꺼져 있고 앱이 작성한 진단 로그는 저장합니다. 앱 진단 로그에는 인증 코드나 운세 글귀를 기록하지 않으며, 로그의 URL 쿼리 값은 가립니다.</p>
+<p>현재 사용하는 무료 상품에서 Cloudflare Workers Logs로 수집된 로그의 보관 기간은 수집 시점부터 7일입니다. 뽑기·코인 기록을 정리하는 매일 오전 3시 30분 작업은 이 로그를 삭제하지 않습니다. D1에는 장애 복구용으로 최근 7일의 데이터베이스 이력이 별도로 남을 수 있습니다. 이용자의 운세북 복원 기능은 제공하지 않습니다. <a href="https://developers.cloudflare.com/observability/pricing/">로그 보관 기준</a> · <a href="https://developers.cloudflare.com/d1/reference/time-travel/">D1 복구 이력 안내</a></p>
+</section>
+<section class="cm-section cm-prose" id="contact">
+<h2>사이트 방문과 이메일 문의</h2>
+<p>공식 사이트는 GitHub Pages에서 제공되며 글꼴을 불러올 때 Google Fonts에 접속할 수 있습니다. 사이트 언어 선택은 이 브라우저에 저장됩니다. 자세한 내용은 <a href="/contact/#site-privacy">사이트 접속·문의 정보 안내</a>에서 확인할 수 있습니다.</p>
+<p>메일을 보내면 타임본즈(TimeBorns)는 Gmail을 통해 회신 주소, 문의 내용과 직접 첨부한 자료를 요청 확인과 응대에 사용합니다. 목적을 달성하면 불필요한 메일과 첨부를 삭제합니다. 법령상 보존이 필요한 경우 해당 범위와 기간만 보관합니다. <a href="https://policies.google.com/privacy?hl=ko">Google 개인정보처리방침</a></p>
+<p>운영·개인정보 문의 창구: 타임본즈(TimeBorns) · <a href="mailto:timebornsofficial@gmail.com?subject=%5B%EC%9A%B4%EC%84%B8%EC%BF%A0%EC%A7%80%20%EB%AC%B8%EC%9D%98%5D">timebornsofficial@gmail.com</a>. 비밀번호, 인증 코드 또는 신분증 전체를 첨부하지 마세요.</p>
+</section>
+</div>
+  </main>
+  <footer class="cm-footer"><div class="cm-wrap">
+    <strong><span data-ko="운세쿠지" data-en="Fortune Kuji">운세쿠지</span> · by TimeBorns</strong>
+    <nav class="cm-doc-links" aria-label="운세쿠지" data-aria-ko="운세쿠지" data-aria-en="Fortune Kuji"><a data-ko="앱 소개" data-en="Overview" href="/fortunecookie/">앱 소개</a>
+<a data-ko="사용 가이드" data-en="Guide" href="/fortunecookie/guide/">사용 가이드</a>
+<a data-ko="고객지원" data-en="Support" href="/fortunecookie/support/">고객지원</a>
+<a data-ko="개인정보 처리 안내" data-en="Privacy information" href="/fortunecookie/privacy/" aria-current="page">개인정보 처리 안내</a>
+<a data-ko="이용약관" data-en="Terms of use" href="/fortunecookie/terms/">이용약관</a></nav>
+    <p><a data-ko="TimeBorns 공통 문의" data-en="Contact TimeBorns" href="/contact/">TimeBorns 공통 문의</a> · <a href="mailto:timebornsofficial@gmail.com?subject=%5B%EC%9A%B4%EC%84%B8%EC%BF%A0%EC%A7%80%20%EB%AC%B8%EC%9D%98%5D">timebornsofficial@gmail.com</a></p>
+    <p>© 2026 TimeBorns</p>
+  </div></footer>
+</body>
+</html>

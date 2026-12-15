@@ -38,6 +38,9 @@
     '/collectormate/guide/': {ko:'컬렉터메이트 사용 설명서 — TimeBorns',en:'CollectorMate user guide — TimeBorns'},
     '/collectormate/support/': {ko:'컬렉터메이트 지원 — TimeBorns',en:'CollectorMate support — TimeBorns'},
     '/timeassistor/': {ko:'TimeAssistor · 빠른 기록과 일정 정리 — TimeBorns',en:'TimeAssistor · Quick capture and planning — TimeBorns'},
+    '/fortunecookie/': {ko:'운세쿠지 · 오늘의 운세 한 장 — TimeBorns',en:'Fortune Kuji · A fortune for today — TimeBorns'},
+    '/fortunecookie/guide/': {ko:'운세쿠지 사용 가이드 — TimeBorns',en:'Fortune Kuji guide — TimeBorns'},
+    '/fortunecookie/support/': {ko:'운세쿠지 고객지원 — TimeBorns',en:'Fortune Kuji support — TimeBorns'},
     '/contact/': {ko:'문의 · TimeBorns',en:'Contact · TimeBorns'}
   };
   function setLanguage(lang, persist = false) {

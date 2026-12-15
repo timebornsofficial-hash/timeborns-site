@@ -1,0 +1,43 @@
+.fortune-page .fc-app {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 20px;
+  color: var(--ink-mid);
+  font-weight: 600;
+}
+.fc-app img { border-radius: 12px; }
+.fc-cover { position: relative; margin: 0; }
+.fc-cover img, .fc-gallery img {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: 12px;
+}
+.fc-cover-title {
+  position: absolute;
+  top: 4%;
+  left: 5%;
+  color: #34251d;
+  font: 600 clamp(1.3rem, 3vw, 2.15rem)/1.4 var(--font-display);
+}
+.fc-cover figcaption, .fc-gallery figcaption {
+  margin-top: 8px;
+  color: var(--ink-mid);
+  font-size: .94rem;
+}
+.fc-gallery {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 20px;
+  margin-top: 24px;
+}
+.fc-gallery figure { margin: 0; }
+.fortune-page .fc-steps li + li { margin-top: 28px; }
+.fortune-page .fc-steps h2 { font-size: 1.22rem; margin-bottom: 6px; }
+@media (max-width: 800px) {
+  .fc-gallery { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 20px 12px; }
+}
+@media (max-width: 480px) {
+  .fc-gallery { grid-template-columns: 1fr; }
+}
