@@ -39,7 +39,7 @@
 <header class="cm-hero"><div class="cm-wrap cm-narrow"><p class="cm-eyebrow"><a href="/collectormate/">컬렉터메이트</a> · by TimeBorns</p>
 <h1>개인정보처리방침 · Android 앱</h1>
 <p class="cm-lead">Google Play에서 설치하는 컬렉터메이트 Android 앱이 수집 기록을 어디에 보관하고, 어떤 때 기기 밖의 서비스와 연결되는지 설명합니다.</p>
-<aside class="cm-note"><strong>적용 범위 · 시행일 2026년 12월 22일</strong><p>이 문서는 Android 앱(패키지 이름 com.timeborns.collectormate)에 적용됩니다. 토스 미니앱으로 이용하는 경우에는 <a href="/collectormate/privacy/">토스 미니앱 개인정보처리방침</a>을 확인해 주세요.</p>
+<aside class="cm-note"><strong>적용 범위 · 시행일 2026년 12월 23일</strong><p>이 문서는 Android 앱(패키지 이름 com.timeborns.collectormate)에 적용됩니다. 토스 미니앱으로 이용하는 경우에는 <a href="/collectormate/privacy/">토스 미니앱 개인정보처리방침</a>을 확인해 주세요.</p>
 </aside>
 </div></header>
 <div class="cm-wrap cm-narrow"><nav aria-label="이 페이지 목차" class="cm-toc"><ul><li><a href="#operator">운영·범위</a></li>
@@ -52,7 +52,7 @@
 <section aria-labelledby="operator-title" class="cm-section cm-prose" id="operator"><h2 id="operator-title">1. 운영 주체와 이 문서의 범위</h2>
 <p>컬렉터메이트(CollectorMate) Android 앱은 TimeBorns가 제공하는 카드 바인더 수집 정리 앱입니다. 개인정보 및 기록 관련 문의는 <a href="mailto:timebornsofficial@gmail.com?subject=%5B%EC%BB%AC%EB%A0%89%ED%84%B0%EB%A9%94%EC%9D%B4%ED%8A%B8%20%EA%B0%9C%EC%9D%B8%EC%A0%95%EB%B3%B4%20%EB%AC%B8%EC%9D%98%5D">timebornsofficial@gmail.com</a>로 접수합니다.</p>
 <p>회원가입·로그인 기능이 없고, 수집 기록을 TimeBorns 서버로 보내거나 동기화하지 않습니다. 다만 아래 3장처럼 사용자가 켠 카드 이미지, 누른 링크, 직접 고른 백업 파일 저장처럼 기기 밖의 서비스와 연결되는 경우가 있습니다.</p>
-<p>앱이 요청하는 Android 권한은 인터넷 접속뿐입니다. 위치·연락처·카메라·사진·마이크 권한을 요청하지 않으며, 광고 ID와 Android ID를 사용하지 않습니다. 앱에는 광고·분석·오류 수집 SDK가 들어 있지 않습니다.</p>
+<p>앱은 위치·연락처·카메라·사진·마이크 권한을 요청하지 않으며, TimeBorns는 Android ID를 사용하지 않습니다. 0.1.4 버전부터 광고를 보여주기 위해 Google AdMob(Google 모바일 광고 SDK)이 들어 있고, 이에 필요한 인터넷·네트워크 상태 확인·광고 ID 권한과, 광고 SDK가 함께 넣는 Android 광고 서비스(관심 주제·광고 성과 측정)·통신망 종류 확인·백그라운드 작업 권한을 사용합니다. 이 권한들은 허용 창이 뜨지 않는 권한입니다. 0.1.3 이하 버전에는 광고 SDK가 없고 광고 ID를 사용하지 않습니다. 별도의 분석·오류 수집 SDK는 넣지 않았습니다.</p>
 <p>공식 웹사이트 방문에 관한 내용은 <a href="/contact/#site-privacy">사이트 접속·문의 정보 안내</a>에서 구분하여 설명합니다.</p>
 </section>
 <section aria-labelledby="data-title" class="cm-section cm-prose" id="data"><h2 id="data-title">2. 기기에 보관하는 정보와 사용 목적</h2>
@@ -63,7 +63,7 @@
 </div><div><dt>홈 화면 위젯 정보</dt>
 <dd>홈 화면 위젯을 그리기 위해 바인더 이름, 수집 진행률, 마지막으로 본 페이지, 아직 체크하지 않은 카드의 이름과 칸 위치를 앱 전용 저장 공간에 따로 보관하고, 위젯마다 고른 바인더 설정을 저장합니다. 이 정보는 기기 밖으로 보내지 않습니다. 홈 화면에 표시되므로 화면을 볼 수 있는 사람에게 보일 수 있습니다.</dd>
 </div><div><dt>이용 상태</dt>
-<dd>바인더별 무료 시작과 이용 기간을 기기에서 관리합니다. 현재 버전에는 결제와 광고가 없습니다.</dd>
+<dd>바인더별 무료 시작과 이용 기간, 연장 광고를 끝까지 봤는지와 그 시각을 기기에서 관리합니다. TimeBorns 서버로 보내지 않으며, 앱에는 결제 기능이 없습니다.</dd>
 </div><div><dt>사진</dt>
 <dd>Android 앱에는 사진을 등록하는 기능이 없습니다. 백업 파일을 복원해도 사진 원본은 앱에 저장되지 않습니다.</dd>
 </div><div><dt>수동 백업</dt>
@@ -77,6 +77,7 @@
 <p><strong>카드 검색:</strong> 카드 이름·번호 검색은 앱에 포함된 카드 목록을 기기에서 조회하며, 검색어를 외부로 보내지 않습니다.</p>
 <p><strong>제휴 링크:</strong> 수집용품에서 ‘쿠팡에서 상품 보기’를 누르면 쿠팡 파트너스가 발급한 링크를 기기의 브라우저 등 외부 앱으로 엽니다. 앱은 이 주소에 설치 식별값·바인더 기록·메모를 붙이지 않습니다. 링크를 열면 쿠팡에 IP 주소와 브라우저 정보가 전달될 수 있고, 이 링크를 통한 구매로 TimeBorns가 수수료를 받을 수 있습니다.</p>
 <p><strong>안내 링크와 문의 메일:</strong> 사용법·권리 안내 링크나 문의 메일을 누르면 사용자가 고른 브라우저·메일 앱이 열리고, 그 서비스의 처리 방침이 적용됩니다.</p>
+<p><strong>광고(Google AdMob, 0.1.4 버전부터):</strong> 바인더 이용 기간을 연장할 때 사용자가 선택해서 보는 보상형 광고와, 홈·내 바인더·ETC 화면 아래의 배너 광고를 Google AdMob이 제공합니다. 광고를 요청하고 보여줄 때 Google의 광고 SDK가 광고 ID 등 기기 식별자, IP 주소(대략적인 위치를 추정하는 데 쓰일 수 있음), 앱 실행·광고 조회·누름 같은 사용 정보, 오류·성능 같은 진단 정보를 자동으로 수집하며, Google은 이를 광고 제공(맞춤 광고 포함)·분석·부정 이용 방지에 사용합니다. 전송 구간은 암호화됩니다. 앱은 바인더 이름·수집 기록·메모·검색어·설치 식별값을 광고 요청에 넣지 않습니다. 처리하는 곳은 Google(Google LLC 및 계열사)이며 정보가 국외 서버에서 처리될 수 있습니다. 보관 기간과 자세한 내용은 <a href="https://policies.google.com/technologies/partner-sites?hl=ko" rel="noopener noreferrer" target="_blank">Google이 파트너 앱의 정보를 사용하는 방법</a>과 <a href="https://policies.google.com/privacy?hl=ko" rel="noopener noreferrer" target="_blank">Google 개인정보처리방침</a>에서 확인할 수 있습니다.</p>
 <p><strong>Google Play와 Android:</strong> 앱 설치·업데이트와, 사용자가 기기에서 허용한 경우의 오류·사용 통계는 Google의 정책에 따라 Google이 처리합니다. TimeBorns는 이를 통해 개인을 식별할 수 있는 정보를 받지 않습니다.</p>
 </section>
 <section aria-labelledby="retention-title" class="cm-section cm-prose" id="retention"><h2 id="retention-title">4. 보관·삭제·백업의 범위</h2>
@@ -86,12 +87,12 @@
 <p>문의 시 보내는 이메일 주소·문의 내용·첨부·답변 기록은 Gmail을 통해 문의 대응과 권리 요청 확인에 사용하고, 목적을 달성한 뒤 불필요한 정보를 정리합니다. 법률상 별도 보관이 필요한 경우에는 그 근거와 범위에 따릅니다.</p>
 </section>
 <section aria-labelledby="choices-title" class="cm-section cm-prose" id="choices"><h2 id="choices-title">5. 이용자의 선택·권리와 보호</h2>
-<p>ETC에서 포켓몬·원피스 카드 이미지를 각각 켜고 끌 수 있고, 기록 백업과 항목별 삭제를 할 수 있습니다. 개인정보에 관한 열람·정정·삭제·처리정지 요청은 공식 이메일로 알려 주세요. 기기에만 있는 기록은 운영자가 직접 처리할 수 없으므로 필요한 앱 안 조치를 안내합니다. 접수에 불필요한 주민등록번호·신분증 전체·다른 사람의 정보는 보내지 마세요.</p>
+<p>ETC에서 포켓몬·원피스 카드 이미지를 각각 켜고 끌 수 있고, 기록 백업과 항목별 삭제를 할 수 있습니다. 광고 ID는 Android 설정의 광고 메뉴(기기에 따라 Google › 광고 또는 개인 정보 보호 › 광고)에서 재설정하거나 삭제할 수 있고, 삭제하면 앱과 광고 SDK가 그 값을 쓸 수 없습니다. 보상형 광고는 보지 않아도 기록 조회·검색·백업·삭제를 계속 쓸 수 있습니다. 개인정보에 관한 열람·정정·삭제·처리정지 요청은 공식 이메일로 알려 주세요. 기기에만 있는 기록은 운영자가 직접 처리할 수 없으므로 필요한 앱 안 조치를 안내합니다. 접수에 불필요한 주민등록번호·신분증 전체·다른 사람의 정보는 보내지 마세요.</p>
 <p>앱은 저장·복원할 때 형식을 검사합니다. 백업 파일 자체는 암호화하지 않으므로 안전한 곳에 보관하세요.</p>
 <p>컬렉터메이트는 회원 정보나 연락처를 받지 않으며, 만 14세 미만 아동을 대상으로 한 별도 개인정보 처리를 하지 않습니다.</p>
 </section>
 <section aria-labelledby="changes-title" class="cm-section cm-prose" id="changes"><h2 id="changes-title">6. 시행과 변경 안내</h2>
-<p>이 방침은 2026년 12월 22일부터 적용됩니다. 처리 내용이 바뀌면 이 페이지에 변경 사항과 시행일을 먼저 알리고, 별도 동의가 필요한 경우에는 앱에서 따로 안내합니다.</p>
+<p>이 방침은 2026년 12월 23일부터 적용됩니다. 2026년 12월 22일 방침에서 바뀐 내용은 0.1.4 버전부터 들어가는 Google AdMob 광고와 광고 ID 처리, 광고 관련 선택 방법입니다. 처리 내용이 바뀌면 이 페이지에 변경 사항과 시행일을 먼저 알리고, 별도 동의가 필요한 경우에는 앱에서 따로 안내합니다.</p>
 </section>
 </div>
 </main>
