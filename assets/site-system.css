@@ -44,8 +44,8 @@
 .site-v3 .product-grid { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: 28px; }
 .site-v3 .product-card { min-width: 0; position: relative; background: var(--parchment); border: 1px solid #d8c8a9; border-radius: 12px; overflow: hidden; box-shadow: 0 4px 14px rgba(44,36,22,.06); }
 .site-v3 .product-card > a { display: flex; flex-direction: column; height: 100%; }
-.site-v3 .product-card[data-product="dayfall"] { display: flex; flex-direction: column; }
-.site-v3 .product-card[data-product="dayfall"] > a { height: auto; flex: 1; }
+.site-v3 .product-card:is([data-product="dayfall"], [data-product="collectormate"], [data-product="fortunecookie"]) { display: flex; flex-direction: column; }
+.site-v3 .product-card:is([data-product="dayfall"], [data-product="collectormate"], [data-product="fortunecookie"]) > a { height: auto; flex: 1; }
 .site-v3 .product-platform-links { display: flex; flex-wrap: wrap; gap: .25rem 1rem; padding: 0 1.25rem .85rem; }
 .site-v3 .product-platform-links a { display: inline-flex; align-items: center; min-height: 44px; color: #345644; text-decoration: underline; text-underline-offset: .2em; }
 .site-v3 .product-platform-links a:focus-visible { outline: 2px solid currentColor; outline-offset: 2px; }
