@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Fortune Kuji Privacy Policy — TimeBorns</title>
+  <meta name="description" content="Privacy policy for the Fortune Kuji Android app: what stays on your phone, the automatic account, what our server handles, ads and outside services, and how to ask for deletion.">
+  <link rel="canonical" href="https://timeborns.com/fortunecookie/en/privacy/">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="TimeBorns">
+  <meta property="og:locale" content="en_US">
+  <meta property="og:url" content="https://timeborns.com/fortunecookie/en/privacy/">
+  <meta property="og:title" content="Fortune Kuji Privacy Policy — TimeBorns">
+  <meta property="og:description" content="Privacy policy for the Fortune Kuji Android app: what stays on your phone, the automatic account, what our server handles, ads and outside services, and how to ask for deletion.">
+  <meta property="og:image" content="https://timeborns.com/assets/images/fortune-kuji/fox-1280.webp">
+  <meta property="og:image:width" content="1280">
+  <meta property="og:image:height" content="960">
+  <meta property="og:image:alt" content="A white fox under a sunset sky, holding an envelope">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="/favicon.ico">
+  <link rel="stylesheet" href="/style.css">
+  <link rel="stylesheet" href="/collectormate/site.css">
+  <link rel="stylesheet" href="/assets/site-system.css">
+  <link rel="stylesheet" href="/fortunecookie/site.css">
+  <style>
+    :root:lang(en) :is(h1, h2, p, li, td, th, summary) { word-break: normal; overflow-wrap: break-word; }
+    .cm-table { overflow-x: auto; margin: 1rem 0; }
+    .cm-table table { width: 100%; border-collapse: collapse; font-size: .94em; }
+    .cm-table :is(th, td) { border: 1px solid color-mix(in srgb, currentColor 22%, transparent); padding: .7em .8em; text-align: left; vertical-align: top; }
+    @media (min-width: 641px) { .cm-table td:first-child { min-width: 12em; } }
+    @media (max-width: 640px) { .cm-table thead { display: none; } .cm-table :is(table, tbody, tr, td) { display: block; } .cm-table td { border-top: 0; } .cm-table td:first-child { border-top: 1px solid color-mix(in srgb, currentColor 22%, transparent); font-weight: 700; } .cm-table tr { margin-bottom: 1rem; } }
+  </style>
+</head>
+<body class="site-v3 collectormate-page fortune-page">
+  <a class="cm-skip" href="#main">Skip to content</a>
+  <nav class="nav" aria-label="Menu"><a class="nav-logo" href="/" aria-label="TimeBorns home"><img src="/assets/hourglass.svg" width="26" height="40" alt=""><span class="nav-logo-text">TIMEBORNS</span></a></nav>
+  <main id="main">
+<header class="cm-hero"><div class="cm-wrap cm-narrow">
+<p class="cm-eyebrow">Fortune Kuji · TimeBorns</p><h1>Fortune Kuji Privacy Policy</h1><p class="cm-lead">Effective December 24, 2026. This page explains what Fortune Kuji, the app on Google Play, keeps on your phone, what our server handles, and what goes to ad and other outside services.</p>
+</div></header><div class="cm-wrap cm-narrow">
+<section class="cm-section cm-prose" id="scope"><h2>1. Who we are and what this covers</h2>
+<p>Fortune Kuji (package name <code>com.timeborns.fortunecookie</code>, “the app”) is made and run by TimeBorns, a business based in South Korea. This policy covers the app installed from Google Play. The same app is called 운세쿠지 in Korean and 運勢くじ in Japanese.</p>
+<p>There is no login. We don’t ask for or collect your name, phone number, email address, Google account details, contacts, photos or precise location.</p></section>
+<section class="cm-section cm-prose" id="device"><h2>2. What stays on your phone</h2>
+<ul><li><strong>Fortune Book</strong>: the cards and lines you’ve drawn, your favorites, your collection progress, your petals and your place on My Board are stored only in the app’s own space. App backup is turned off, so they are not part of your Google backup. They can be lost if you delete the app, clear its data or change phones, and we can’t restore them.</li>
+<li><strong>Install key</strong>: a random key made the first time you open the app. It is kept in the app’s own space and in Google Block Store, and is used only to find your account on our server. If Google backup is on, the key may be included in that backup and carry your server records, such as coins, over to a new phone. Your Fortune Book does not move with it.</li>
+<li><strong>Home screen widgets</strong>: Card of the Day shows only cards stored on your phone. The Shared Board widget gets only the number of cards left and the grades opened most recently from our server.</li>
+<li><strong>Reminders (optional)</strong>: the 9 AM and 6 PM reminders come only if you turn them on. Your phone rings them itself. The setting is stored on your phone and is never sent to our server. You can turn them off in the app or in your phone’s notification settings.</li>
+<li><strong>Rating and update windows</strong>: these are shown by Google Play. We aren’t told whether you left a rating or a review.</li></ul></section>
+<section class="cm-section cm-prose" id="account"><h2>3. The automatic account</h2>
+<p>When you first open the app, and whenever your session expires, the app sends your install key and a Google Play Integrity token to our server. Our server asks Google whether the app is the genuine one from Google Play and whether the device is genuine. We do this to stop automated access from modified apps.</p>
+<p>We don’t store the install key itself, the token, or Google’s answer. We keep an identifier derived from the key that works only in this service, an internal user number, the time the account was made, and a yes/no note of whether the account was made again on the same device. A session lasts 30 minutes.</p>
+<p>Where Google’s device recall feature is available, we also read and write a marker that Google keeps for the device, so that repeated account creation can be recognized. Google stores that marker. TimeBorns never receives your device’s serial number or other unique hardware ID.</p></section>
+<section class="cm-section cm-prose" id="server"><h2>4. What our server handles, and why</h2>
+<p>Our server runs on Cloudflare Workers and D1. It keeps the state of My Board and the Shared Board, permission to open a spot, the record of coins received and used, and records that stop the same request being counted twice. If a result was decided but could not be saved to your phone, we hold that card and line for a while so we can deliver the same result again, and delete them once your phone confirms it has saved them.</p>
+<p>We use your IP address to limit excessive access. To look into faults, we log the time of a request, the type of route, the processing step, the response status and any error code. These logs are kept for 7 days.</p>
+<p>We use this information only to run the app, prevent abuse, investigate faults and answer your questions. It is handled in South Korea, where we are based, and in the countries and regions where Cloudflare and Google have servers.</p></section>
+<section class="cm-section cm-prose" id="external"><h2>5. Ads and outside services</h2>
+<p>The app shows Google AdMob banner ads, and video ads that you can choose to watch for a coin. When you use the app, the following is sent from your phone to outside companies.</p>
+<div class="cm-table"><table><thead><tr><th>Sent to</th><th>What is sent</th><th>Why</th></tr></thead><tbody><tr><td>Google LLC<br>(Google AdMob)</td><td>IP address (which may be used to estimate your general location), app activity such as launches, taps and video ad views, performance data such as crashes, launch time and battery use, your Android advertising ID and app set ID</td><td>Showing and measuring ads, analytics, fraud prevention</td></tr><tr><td>Google LLC<br>(Google Play Integrity)</td><td>Information used to check that the app and device are genuine</td><td>Preventing abuse</td></tr><tr><td>Cloudflare, Inc.<br>(TimeBorns server)</td><td>IP address and the information in sections 3 and 4</td><td>Running the app, preventing abuse, investigating faults</td></tr></tbody></table></div>
+<p><strong>UK, European Economic Area and Switzerland</strong>: before any ad is requested, a Google consent window asks whether you agree to the use of your data for ads. You can change your answer at any time in the app under Settings → Ads → Ad privacy choices.</p>
+<p>Anywhere in the world, you can reset or delete your advertising ID in your Android settings under Ads. To learn how Google handles data, see <a href="https://policies.google.com/technologies/partner-sites?hl=en">How Google uses information from sites or apps that use its services</a> and the <a href="https://policies.google.com/privacy?hl=en">Google Privacy Policy</a>.</p>
+<p><strong>Coins from ads</strong>: watching a video ad to the end gives you 1 coin, up to 3 times a day. When the ad ends, Google AdMob sends our server a signed confirmation, and we give you the coin after checking it. For this we keep a request number, your user number, the AdMob transaction number, the result and the time.</p></section>
+<section class="cm-section cm-prose" id="retention"><h2>6. How long we keep records</h2>
+<ul><li><strong>Ad request records</strong>: deleted when you next request an ad, once they are more than 2 days old.</li>
+<li><strong>Coin and ad history</strong>: deleted after 31 days.</li>
+<li><strong>Delivery records</strong>: deleted 7 days after your phone confirms the card was saved, or after 90 days if it never does.</li>
+<li><strong>Finished boards</strong>: My Board after 7 days, the Shared Board after 30 days. If a result on the board is still waiting to be delivered, deletion is put off. Permissions to open a spot are deleted one day after they expire.</li>
+<li><strong>Your user record</strong>: this is not deleted automatically. You can ask us to delete it as described below.</li></ul>
+<p>Records are cleared once a day, at 3:30 AM Korean time.</p></section>
+<section class="cm-section cm-prose" id="rights"><h2>7. Your choices and rights</h2>
+<p>Deleting the app, or clearing its data in your Android settings, removes the Fortune Book and the install key from your phone. It does not remove the records on our server.</p>
+<p>To see, correct or delete your server records, to object to or limit how we use them, or to get a copy, write to <a href="mailto:timebornsofficial@gmail.com?subject=%5BFortune%20Kuji%5D%20Support">timebornsofficial@gmail.com</a>. Because there is no login, an email alone may not be enough for us to find your records. If so, we’ll reply with a way to confirm which records are yours. Deleting them removes your user record, My Board, and your coin, opening, delivery and ad request records. The mark on a Shared Board spot you opened stays. After deletion, fault logs remain for up to 7 days and the database recovery history for up to 30 days, and then both disappear automatically.</p>
+<p>We can’t remotely delete a Fortune Book that exists only on your phone. Data collected by Google and your advertising ID are managed through your Android settings and Google’s own pages.</p>
+<p>If you live in the UK or the European Economic Area, we rely on the need to provide the app you asked for (running boards, coins and cards), on our legitimate interests (preventing abuse and fixing faults), and on your consent (ads). You can withdraw consent at any time, and you can complain to your local data protection authority.</p></section>
+<section class="cm-section cm-prose" id="children"><h2>8. Age</h2>
+<p>The app is for people aged 18 and over. Fortunes are for fun and shouldn’t be the basis for important decisions.</p></section>
+<section class="cm-section cm-prose" id="contact"><h2>9. Contact and changes</h2>
+<p>Operator and privacy contact: TimeBorns · <a href="mailto:timebornsofficial@gmail.com?subject=%5BFortune%20Kuji%5D%20Support">timebornsofficial@gmail.com</a>. Please don’t send passwords, verification codes or pictures of ID. We use your email only to answer you and delete it once it is no longer needed.</p>
+<p>If this policy changes, we’ll post the change and its date here. If we start collecting more, or for a new purpose, we’ll post it before the app is updated.</p></section>
+</div>
+  </main>
+  <footer class="cm-footer"><div class="cm-wrap">
+    <strong>Fortune Kuji · by TimeBorns</strong>
+    <nav class="cm-doc-links" aria-label="Fortune Kuji"><a href="/fortunecookie/en/terms/">Terms of Use</a>
+<a href="/fortunecookie/en/privacy/" aria-current="page">Privacy Policy</a>
+<a href="/fortunecookie/en/support/">Support</a></nav>
+    <p><a href="mailto:timebornsofficial@gmail.com?subject=%5BFortune%20Kuji%5D%20Support">timebornsofficial@gmail.com</a></p>
+    <p>© 2026 TimeBorns</p>
+  </div></footer>
+</body>
+</html>
