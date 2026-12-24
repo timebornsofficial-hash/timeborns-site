@@ -32,6 +32,13 @@
     .rules-page .rules-toss .feature-card p { color: var(--ink-mid); font-size: 0.95rem; line-height: 1.8; }
     .rules-page .rules-toss .feature-card h3 { font-size: 1.05rem; line-height: 1.6; }
     .rules-page .rules-toss .features-grid { grid-template-columns: repeat(auto-fit, minmax(min(100%, 240px), 1fr)); }
+    .rules-page .rules-update { margin-top: 48px; }
+    .rules-page .rules-update .rules-title { text-wrap: balance; }
+    .rules-page .rules-toss .rules-update .features-grid { grid-template-columns: repeat(auto-fit, minmax(min(100%, 340px), 1fr)); margin-top: 0; }
+    .rules-page .rules-update .feature-card h4 { color: var(--ink); font-size: 1.05rem; line-height: 1.6; margin-bottom: 8px; }
+    .rules-page .rules-update details { margin-top: 24px; }
+    .rules-page .rules-update summary { cursor: pointer; min-height: 44px; display: list-item; padding: 10px 0; color: var(--ink); font-weight: 600; }
+    .rules-page .rules-update details p { color: var(--ink-mid); font-size: 0.95rem; line-height: 1.8; }
     .rules-page .rules-faq { max-width: 820px; margin-top: 28px; }
     .rules-page .rules-faq details { padding: 18px 0; border-bottom: 1px solid var(--gold); }
     .rules-page .rules-faq summary { cursor: pointer; color: var(--ink); font-size: 1rem; font-weight: 600; line-height: 1.7; }
@@ -46,6 +53,7 @@
     .rules-page a:focus-visible, .rules-page summary:focus-visible { outline: 3px solid var(--ink-mid); outline-offset: 4px; }
     @media (min-width: 1024px) {
       .rules-page .rules-toss .features-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+      .rules-page .rules-toss .rules-update .features-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
     }
     @media (max-width: 600px) {
       .rules-page .rules-example { grid-template-columns: minmax(0, 1fr); }
@@ -162,7 +170,7 @@
 <div class="features-grid">
 <article class="feature-card">
 <h3 data-i18n="91ccd1b464be">매일·매월 규칙</h3>
-<p data-i18n="4ce91b31347d">내가 정한 규칙을 만들고 실천과 연속 기록을 쌓아요. 여행·운동·지출을 정리하는 Event와 함께 기존 규칙도 계속 이용할 수 있어요.</p>
+<p data-i18n="4ce91b31347d">내가 정한 규칙을 만들고 실천과 연속 기록을 쌓아요. 여행·운동·지출을 정리하는 생활관리와 함께 기존 규칙도 계속 이용할 수 있어요.</p>
 </article>
 <article class="feature-card">
 <h3 data-i18n="7b86cab92835">여행일정</h3>
@@ -174,7 +182,7 @@
 </article>
 <article class="feature-card">
 <h3 data-i18n="29740ed2976f">지출정리</h3>
-<p data-i18n="90c4fd9b067f">공과금·OTT·용돈 등을 자유로운 섹터로 나눠요. 결제일, ‘내 하나카드’ 같은 결제수단 별칭과 메모를 직접 입력해요. 현재 지출 관리표는 1개예요.</p>
+<p data-i18n="90c4fd9b067f">공과금·OTT·용돈 등을 원하는 분류로 나눠요. 결제일, ‘내 하나카드’ 같은 결제수단 별칭과 메모를 직접 입력해요. 현재 지출 관리표는 1개예요.</p>
 </article>
 <article class="feature-card">
 <h3 data-i18n="4fb8064721d5">금액은 선택 입력</h3>
@@ -182,8 +190,24 @@
 </article>
 <article class="feature-card">
 <h3 data-i18n="fac83ddf39f1">PDF 내보내기</h3>
-<p data-i18n="fcc2bcca04bc">여행 전체 일정·저장된 운동루틴·지출 관리표를 이미지형 PDF로 보관해요. 지출 PDF는 섹터 안에서 결제일순으로 정리해요. PDF 이용 횟수는 아래 안내처럼 별도로 관리돼요.</p>
+<p data-i18n="fcc2bcca04bc">여행 전체 일정·저장된 운동루틴·지출 관리표를 이미지형 PDF로 보관해요. 지출 PDF는 분류 안에서 결제일순으로 정리해요. PDF 이용 횟수는 아래 안내처럼 별도로 관리돼요.</p>
 </article>
+</div>
+<div class="rules-update">
+<h3 class="rules-title" data-en="Toss version update · December 24, 2026" data-ko="토스 버전 업데이트 · 2026년 12월 24일">토스 버전 업데이트 · 2026년 12월 24일</h3>
+<div class="features-grid">
+<article class="feature-card"><h4 data-en="Your Life tab at a glance" data-ko="생활관리가 한눈에 보여요">생활관리가 한눈에 보여요</h4><p data-en="See upcoming plans, remaining access periods and what is still due this month on the first screen." data-ko="가까운 일정과 남은 이용기간, 이번 달에 더 나갈 돈을 첫 화면에서 확인해요.">가까운 일정과 남은 이용기간, 이번 달에 더 나갈 돈을 첫 화면에서 확인해요.</p></article>
+<article class="feature-card"><h4 data-en="Trips by day, expenses by due date" data-ko="여행은 하루씩, 지출은 결제일 순서로">여행은 하루씩, 지출은 결제일 순서로</h4><p data-en="View one day at a time, and press and hold a plan to move it to another day. Type an expense name to get a suggested category." data-ko="고른 날의 일정만 보고, 길게 눌러 다른 날로 옮겨요. 지출은 이름을 적으면 분류를 추천해요.">고른 날의 일정만 보고, 길게 눌러 다른 날로 옮겨요. 지출은 이름을 적으면 분류를 추천해요.</p></article>
+<article class="feature-card"><h4 data-en="Start workouts from the card" data-ko="운동은 카드에서 바로 시작">운동은 카드에서 바로 시작</h4><p data-en="See the order of exercise and rest as a bar, then start the timer right away." data-ko="운동과 휴식 순서를 막대로 보고 바로 타이머를 켜요.">운동과 휴식 순서를 막대로 보고 바로 타이머를 켜요.</p></article>
+<article class="feature-card"><h4 data-en="A 9 a.m. reminder, too" data-ko="아침 9시에도 알림">아침 9시에도 알림</h4><p data-en="Choose a 9 a.m. reminder in addition to the 8 p.m. one. Reminders are sent only if you agree." data-ko="저녁 8시에 더해 아침 9시 알림도 골라 받을 수 있어요. 동의한 경우에만 보내요.">저녁 8시에 더해 아침 9시 알림도 골라 받을 수 있어요. 동의한 경우에만 보내요.</p></article>
+</div>
+<details><summary data-en="Toss release history" data-ko="토스 출시 이력">토스 출시 이력</summary>
+<p><time datetime="2026-12-24T01:00:00+09:00">2026-12-24 01:00 KST</time> · <strong>20261224-29</strong> · <span data-en="Public update on Toss" data-ko="토스 공개 업데이트">토스 공개 업데이트</span></p>
+<p><time datetime="2026-12-23T15:28:00+09:00">2026-12-23 15:28 KST</time> · <strong>20261223-28</strong> · <span data-en="Public update on Toss" data-ko="토스 공개 업데이트">토스 공개 업데이트</span></p>
+<p><time datetime="2026-12-23T11:30:00+09:00">2026-12-23 11:30 KST</time> · <strong>20261223-27</strong> · <span data-en="Public update on Toss" data-ko="토스 공개 업데이트">토스 공개 업데이트</span></p>
+<p><time datetime="2026-12-21T11:54:00+09:00">2026-12-21 11:54 KST</time> · <strong>20261221-26</strong> · <span data-en="Public update on Toss" data-ko="토스 공개 업데이트">토스 공개 업데이트</span></p>
+<p><time datetime="2026-12-20T20:25:00+09:00">2026-12-20 20:25 KST</time> · <strong>20261220-25</strong> · <span data-en="Public update on Toss" data-ko="토스 공개 업데이트">토스 공개 업데이트</span></p>
+</details>
 </div>
 <div class="toss-promo-gallery"><h3 data-en="Toss mini app · Example screens" data-ko="토스 미니앱 · 화면 예시">토스 미니앱 · 화면 예시</h3><p data-en="Promotional images showing the workout setup and expense screens. The actual screens may differ slightly by version." data-ko="운동루틴 설정과 지출정리 화면을 담은 소개 이미지예요. 실제 화면은 버전에 따라 조금 다를 수 있어요.">운동루틴 설정과 지출정리 화면을 담은 소개 이미지예요. 실제 화면은 버전에 따라 조금 다를 수 있어요.</p><div class="store-gallery"><figure><img alt="토스 운동루틴 설정 예시 홍보 자료" data-alt-en="Toss workout setup promotional example" data-alt-ko="토스 운동루틴 설정 예시 홍보 자료" height="1350" loading="lazy" src="/assets/images/therules-workout-20261201-v01/02_my_routine.jpg" width="1080"/><figcaption data-en="Toss mini app · Example workout setup" data-ko="토스 미니앱 · 운동루틴 설정 예시">토스 미니앱 · 운동루틴 설정 예시</figcaption></figure><figure><img alt="토스 지출정리 가상 데이터 예시 홍보 자료" data-alt-en="Toss expense organizer promotional example with fictional data" data-alt-ko="토스 지출정리 가상 데이터 예시 홍보 자료" height="1350" loading="lazy" src="/assets/images/therules-expense-20261201-v01/02_monthly_expenses.jpg" width="1080"/><figcaption data-en="Toss mini app · Fictional manually entered expenses" data-ko="토스 미니앱 · 직접 입력한 가상 지출 예시">토스 미니앱 · 직접 입력한 가상 지출 예시</figcaption></figure></div></div><figure class="rules-example">
 <a aria-label="토스 미니앱 지출정리 가상 데이터 예시 PDF 열기" data-aria-en="Open the Toss mini app expense PDF with fictional example data" data-aria-ko="토스 미니앱 지출정리 가상 데이터 예시 PDF 열기" href="../assets/the-rules-toss-expense-example.pdf" rel="noopener noreferrer" target="_blank">
@@ -191,7 +215,7 @@
 </a>
 <figcaption>
 <h3 class="rules-title" data-i18n="fe29e20fe158">토스 미니앱 버전 · 지출 PDF 예시</h3>
-<p class="rules-lead" data-i18n="09fd20071056">입력한 내용을 한 장에 모아 보세요. 섹터별 항목과 결제수단 별칭, 결제일, 월 예상 금액을 함께 확인할 수 있어요.</p>
+<p class="rules-lead" data-i18n="09fd20071056">입력한 내용을 한 장에 모아 보세요. 분류별 항목과 결제수단 별칭, 결제일, 월 예상 금액을 함께 확인할 수 있어요.</p>
 <p class="rules-note" data-i18n="bdfb4b72dc30">가상 데이터 예시입니다. 실제 사용자 기록이나 금융기관 조회 내역이 아니며, 2026-11-18 검증용 가상 입력으로 만든 PDF예요.</p>
 <a class="btn btn-outline" data-i18n="f4fded712c85" download="" href="../assets/the-rules-toss-expense-example.pdf">가상 데이터 예시 PDF</a>
 <p class="rules-note" data-i18n="d5c1ed6ac110">이 웹사이트의 예시 파일은 바로 열어 볼 수 있어요. 앱에서 내 기록을 PDF로 내보낼 때는 별도 PDF 이용 횟수가 적용돼요.</p>
