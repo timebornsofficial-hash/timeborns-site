@@ -1,0 +1,19 @@
+/* 바인더 공유 링크를 앱 없이 연 사람이 보는 화면. 다른 페이지와 스타일을 나누지 않는다. */
+* { box-sizing: border-box; margin: 0; }
+[hidden] { display: none !important; }
+html { -webkit-text-size-adjust: 100%; }
+body { background: #f6eee0; color: #2f2620; font: 400 16px/1.6 -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", "Noto Sans KR", "Malgun Gothic", "Segoe UI", sans-serif; word-break: keep-all; overflow-wrap: anywhere; }
+main { max-width: 440px; margin: 0 auto; padding: 20px 20px 24px; display: flex; flex-direction: column; gap: 16px; }
+.hero { display: block; width: 100%; height: auto; border-radius: 16px; background: #1f2b52; }
+h1 { font-size: 1.55rem; line-height: 1.35; font-weight: 700; }
+.from { font-size: .9rem; color: #6b5a48; }
+#line, #bad-text { color: #4f4237; margin-top: 4px; }
+.actions { display: flex; flex-direction: column; gap: 10px; }
+.btn { display: flex; align-items: center; justify-content: center; min-height: 54px; padding: 13px 16px; border-radius: 14px; border: 1px solid #b8a487; background: #fffdf8; color: #2f2620; font-weight: 700; text-align: center; text-decoration: none; }
+.btn.primary { background: #7b4a28; border-color: #7b4a28; color: #fff; }
+.btn:active { opacity: .85; }
+.note { font-size: .88rem; color: #5c4b3a; background: #efe4d0; border-radius: 12px; padding: 12px 14px; }
+footer { max-width: 440px; margin: 0 auto; padding: 8px 20px 32px; display: flex; flex-wrap: wrap; gap: 0 18px; font-size: .85rem; color: #5c4b3a; }
+footer a { color: #5c4b3a; text-underline-offset: 3px; padding: 10px 0; }
+footer p { flex-basis: 100%; }
+:focus-visible { outline: 3px solid #345644; outline-offset: 3px; }

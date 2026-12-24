@@ -9,3 +9,6 @@ exclude:
   - vendor/gems/
   - vendor/ruby/
   - collectormate/_review.md
+# Android App Links verification file lives in a dot directory, which Jekyll skips by default.
+include:
+  - .well-known

@@ -1,0 +1,14 @@
+[
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.timeborns.collectormate",
+      "sha256_cert_fingerprints": [
+        "3D:A1:61:1B:2F:0F:44:D3:4A:E1:17:A6:54:22:07:55:69:8E:09:B0:EB:24:D4:F4:46:6B:27:79:1A:17:00:D3",
+        "A9:00:F3:0F:8A:A1:A3:78:1F:FA:BD:C0:89:EC:D6:E7:55:94:FD:D4:19:34:7B:C9:6D:DB:DD:E1:B3:7A:08:67",
+        "AC:BF:8E:FC:92:F7:4A:F8:2F:57:BD:88:7E:3E:79:8B:B9:D2:01:95:48:FB:34:02:5F:55:56:D3:C7:C9:D9:5C"
+      ]
+    }
+  }
+]
