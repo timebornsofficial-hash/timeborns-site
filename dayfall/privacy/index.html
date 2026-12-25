@@ -68,7 +68,7 @@
 </section>
 <div class="page-content">
 <div class="policy-date">
-<strong>Effective Date:</strong> December 24, 2026  · 
+<strong>Effective Date:</strong> December 26, 2026  · 
         <strong>App:</strong> Dayfall  · 
         <strong>Developer:</strong> TimeBorns
         (<a href="mailto:timebornsofficial@gmail.com" style="color:var(--gold-dark);">timebornsofficial@gmail.com</a>)
@@ -87,9 +87,10 @@
           your calendar events are sent to a TimeBorns server so that your partner can see them (see Section 7).
         </p>
 <p>
-          This policy describes Android v1.1.0. Features that are new in v1.1.0 are the Partner Calendar,
-          taking a photo from Dayfall, receiving a shared payment message, and place recording that
-          resumes by itself after the phone restarts.
+          This policy describes Android v1.2.0. New in v1.2.0 are search, an optional app lock, and an
+          optional view of the events in your phone's own calendars. The Partner Calendar, taking a photo
+          from Dayfall, receiving a shared payment message, and place recording that resumes by itself
+          after the phone restarts have been part of Dayfall since v1.1.0.
         </p>
 <p>
           Android device-to-device transfer, place-name lookup, and the advertising SDK can involve
@@ -110,11 +111,14 @@
 <li>Payment details entered manually, extracted from text you paste or share with Dayfall, or recorded from supported app notifications when you enable that feature; saved fields, temporary queued fields, and text retained in older records are described in Section 4</li>
 <li>Calendar events, birthdays, anniversaries, and other important dates you enter</li>
 <li>App preferences and settings, including when Dayfall was first used, when a Google Play review window was last requested, and which app version you were last told about</li>
+<li>If you show your phone's calendars in Dayfall: that choice, and which of the calendars you chose (see Section 3.5)</li>
+<li>If you use the app lock: a salted hash of your passcode, whether fingerprint or face is allowed, and the number of wrong attempts (see Section 3.6)</li>
 <li>If you use Partner Calendar: a random connection key, and the partner's name and events last received (see Section 7)</li>
 </ul>
 <p>
           Dayfall does not upload these memory records to a TimeBorns server, except for the calendar events
-          of a Partner Calendar you connect (Section 7).
+          of a Partner Calendar you connect (Section 7). Search looks through these records on the device only;
+          the words you type there are neither stored nor sent.
           Backup, sharing, and third-party processing are described in Sections 3, 5, and 6.
         </p>
 </div>
@@ -183,6 +187,26 @@
           supported card and bank app list before reading notification text, then processes
           notifications that appear to describe a payment. Other apps' notification content
           is ignored. The processing, storage, and controls are described in Section 4.
+        </p>
+<h3>3.5 Optional Access to Your Phone's Calendars</h3>
+<p>
+          Dayfall can show events from the calendars on your phone, such as Google Calendar or Samsung Calendar,
+          next to your own records. This is off by default. Dayfall requests Android's calendar permission only
+          when you turn it on in Settings, and you choose which calendars are shown.
+        </p>
+<ul>
+<li><strong>What is read:</strong> the names and accounts of the calendars on the phone, and, for the months you look at, each event's title, start and end, whether it lasts all day, and whether it was cancelled or declined. Locations, guests, and descriptions are not read.</li>
+<li><strong>How it is used:</strong> only to show the events in gray in the calendar, the summary, and the day screen. Dayfall does not store the events, include them in backups, widgets, reminders, Memory Cards, or a Partner Calendar, or send them to TimeBorns or to advertisers.</li>
+<li><strong>Read only:</strong> Dayfall has no permission to add, change, or delete events in your phone's calendars. Tapping an event opens it in your phone's calendar app.</li>
+<li><strong>Turning it off:</strong> turn it off in Dayfall Settings, or remove the calendar permission in Android Settings.</li>
+</ul>
+<h3>3.6 Optional App Lock, Fingerprint, and Face</h3>
+<p>
+          You can lock Dayfall with a 4-digit passcode. This is off by default. Dayfall keeps only a salted hash
+          of the passcode on the device. If you also allow fingerprint or face, Android checks it and tells Dayfall
+          only whether it matched; Dayfall never receives your fingerprint, face, or the phone's own screen lock code.
+          The app lock hides the app's screens. It does not encrypt your records, and home screen widgets and
+          notifications are not locked.
         </p>
 </div>
 <div class="policy-section">
@@ -330,6 +354,7 @@
 <p>
 <strong>Deleting local data:</strong> You can delete memory records in the app.
           Settings &gt; Delete all data removes local records and app-managed photo and Memory Card copies.
+          It also turns off the app lock and the view of your phone's calendars.
           If a Partner Calendar is connected, it also ends the connection and deletes the shared copy of your
           events from the server (Section 7).
           This does not delete original photos in your device's photo library, backup files or
