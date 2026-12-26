@@ -44,8 +44,8 @@
 .site-v3 .product-grid { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: 28px; }
 .site-v3 .product-card { min-width: 0; position: relative; background: var(--parchment); border: 1px solid #d8c8a9; border-radius: 12px; overflow: hidden; box-shadow: 0 4px 14px rgba(44,36,22,.06); }
 .site-v3 .product-card > a { display: flex; flex-direction: column; height: 100%; }
-.site-v3 .product-card:is([data-product="dayfall"], [data-product="collectormate"], [data-product="fortunecookie"]) { display: flex; flex-direction: column; }
-.site-v3 .product-card:is([data-product="dayfall"], [data-product="collectormate"], [data-product="fortunecookie"]) > a { height: auto; flex: 1; }
+.site-v3 .product-card:has(> .product-platform-links) { display: flex; flex-direction: column; }
+.site-v3 .product-card:has(> .product-platform-links) > a { height: auto; flex: 1; }
 .site-v3 .product-platform-links { display: flex; flex-wrap: wrap; gap: .25rem 1rem; padding: 0 1.25rem .85rem; }
 .site-v3 .product-platform-links a { display: inline-flex; align-items: center; min-height: 44px; color: #345644; text-decoration: underline; text-underline-offset: .2em; }
 .site-v3 .product-platform-links a:focus-visible { outline: 2px solid currentColor; outline-offset: 2px; }
@@ -152,4 +152,35 @@
 @media(prefers-reduced-motion:reduce) {
   html { scroll-behavior: auto; }
   .site-v3 *, .site-v3 *::before, .site-v3 *::after { transition: none !important; animation: none !important; }
+}
+
+/* Store links, study guide and Korean policy documents */
+.site-v3 .app-launch { display: flex; gap: 12px; align-items: stretch; flex-wrap: wrap; }
+.site-v3 .app-launch > a { display: inline-flex; justify-content: center; align-items: center; margin: 0; min-height: 48px; font: 600 .94rem/1.5 var(--font-body); border: 1px solid #345644; border-radius: 8px; background: var(--cream); color: #284533; }
+.site-v3 .app-launch > a:first-child { background: #345644; color: #fff; }
+.site-v3 .app-launch > a:hover { background: #253e30; color: white; }
+.site-v3 .product-card > a:focus-visible { outline: 3px solid #345644; outline-offset: -3px; }
+.site-v3 .app-launch a:focus-visible { outline: 3px solid #345644; outline-offset: 3px; }
+.site-v3 :is(.page-hero-sub, .cm-lead, .platform-explainer, .w2-overview p, .app-launch a) { word-break: keep-all; overflow-wrap: anywhere; text-wrap: pretty; }
+.site-v3 .platform-explainer { font: 400 1rem/1.85 var(--font-body); }
+.site-v3.dayfall-toss-policy header p { word-break: keep-all; overflow-wrap: anywhere; }
+.site-v3 .w2-overview { display: grid; grid-template-columns: 3fr 2fr; align-items: start; gap: clamp(24px, 5vw, 64px); line-height: 1.85; }
+.site-v3 .w2-overview img { width: 100%; height: auto; border-radius: 12px; }
+.site-v3 .w2-overview article { margin-bottom: 2rem; }
+.site-v3 .w2-overview p { margin: .8rem 0; }
+.site-v3 .w2-overview a { color: #345644; text-decoration: underline; text-underline-offset: 3px; }
+.site-v3 .w2-overview summary { cursor: pointer; color: #345644; font-weight: 600; }
+.site-v3 .android-guides { padding-block: .75rem; }
+.site-v3 .android-guides span { font-weight: 600; }
+.site-v3.dayfall-toss-policy main { max-width: 840px; margin: 0 auto 4rem; width: 100%; padding: 88px 24px 0; }
+.site-v3.w2-policy main { padding-top: 16px; }
+.site-v3:is(.w2-policy, .dayfall-toss-policy) main { font: 400 1rem/1.9 var(--font-body); overflow-wrap: anywhere; }
+.site-v3:is(.w2-policy, .dayfall-toss-policy) main h1 { margin: 1.4rem 0; font-size: clamp(1.9rem, 4vw, 2.65rem); line-height: 1.35; }
+.site-v3:is(.w2-policy, .dayfall-toss-policy) main h2 { font-size: 1.3rem; line-height: 1.5; margin: 1.8rem 0 .6rem; }
+.site-v3:is(.w2-policy, .dayfall-toss-policy) main ul { padding-left: 1.3rem; list-style: disc; }
+.site-v3:is(.w2-policy, .dayfall-toss-policy) main a { color: #345644; text-decoration: underline; }
+@media (max-width: 768px) {
+  .site-v3 .w2-overview { grid-template-columns: 1fr; }
+  .site-v3 .app-launch { flex-direction: column; align-items: stretch; }
+  .site-v3 .app-launch > a { width: 100%; }
 }
