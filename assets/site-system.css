@@ -58,7 +58,6 @@
 .site-v3 .product-art .art-dayfall { object-position: 50% 68%; }
 .site-v3 .product-art .art-the-rules { object-position: 50% 25%; }
 .site-v3 .product-art .art-w2 { object-position: 50% 26%; }
-.site-v3 .product-art .art-afternote { object-position: 50% 72%; }
 .site-v3 .product-name { position: absolute; top: 0; left: 0; right: 0; margin: 0; padding: 16px 18px 24px; font: 600 clamp(1.3rem,2vw,1.65rem)/1.35 var(--font-display); color: #2c2416; background: linear-gradient(#f7efdf 0%,#f7efdfed 50%,#f7efdf00 100%); }
 .site-v3 .product-status { position: absolute; right: 12px; bottom: 12px; max-width: calc(100% - 24px); padding: 7px 10px; border-radius: 5px; font: 600 .76rem/1.45 var(--font-body); background: #f8f2e6; color: #4e3d24; border: 1px solid #bca982; text-align: center; }
 .site-v3 .product-status.is-live { background: #345644; color: #fff; border-color: #345644; }
