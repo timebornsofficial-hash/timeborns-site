@@ -69,8 +69,8 @@
 <div class="page-content">
 <div class="policy-date">
 <strong>Initial Effective Date:</strong> September 28, 2026<br/>
-<strong>Revision Effective Date:</strong> December 24, 2026 — Advertising choices in the European Economic Area, the United Kingdom, and Switzerland (Android 2.6)<br/>
-<span lang="ko">최초 시행: 2026-09-28 · 이번 개정 적용: 2026-12-24 (Android 2.6 유럽 · 영국 · 스위스 광고 동의 설명 추가) · 이전 개정: 2026-12-24</span><br/>
+<strong>Revision Effective Date:</strong> December 28, 2026 — Free travel, workout, expense, and PDF tools in the Android app (Android 2.8)<br/>
+<span lang="ko">최초 시행: 2026-09-28 · 이번 개정 적용: 2026-12-28 (Android 2.8 여행 · 운동 · 지출 · PDF 무료 이용 반영) · 이전 개정: 2026-12-24</span><br/>
 <strong>App:</strong> The Rules  · 
         <strong>Developer:</strong> TimeBorns
         (<a href="mailto:timebornsofficial@gmail.com" style="color:var(--gold-dark);">timebornsofficial@gmail.com</a>)
@@ -113,7 +113,8 @@
 <p>
           In the Android version, local records also include explicit failure outcomes and corrections,
           rule order and schedules, achievements and trophies, notification preferences, widget mappings
-          and appearance settings, and guidance and review-prompt history. Rule and reward records are
+          and appearance settings, guidance and review-prompt history, and, in version 2.8 and later, the
+          name you give your Harujigi. Rule, reward, and Harujigi records are
           stored in a local Room database; settings and widget mappings are stored in DataStore.
         </p>
 <h3 id="toss-data">2.1 Toss Mini App Version — Additional Local Records</h3>
@@ -145,11 +146,13 @@
 <li>Travel names and dates, itinerary titles and times, notes, and completion checks.</li>
 <li>Workout routine names, exercise and rest steps, durations, and notes entered by you.</li>
 <li>Expense table names, sectors, item names, optional expected amounts, payment days, payment-method aliases, and notes entered by you.</li>
-<li>The currency you choose for expenses and the days on which you finished a workout. The app reads your SIM or device country on the device to suggest a currency and to apply regional ad protections. The country is not stored by the app or sent to a TimeBorns server.</li>
-<li>Access expiry times, remaining PDF counts for each tool, reward-processing identifiers, the date an exercise completion bonus was claimed, and PDF save-confirmation records, including the selected document's URI and size.</li>
+<li>The currency you choose for expenses and the days on which you finished a workout. The app reads your SIM or device country on the device to suggest a currency and to apply regional ad protections. For regional ad protections, version 2.8 and later also reads the country of the mobile network you are connected to. The country is not stored by the app or sent to a TimeBorns server.</li>
+<li>The date an exercise completion bonus was claimed, and internal identifiers that prevent one request from creating the same trip plan twice.</li>
+<li>In versions earlier than 2.8: access expiry times, remaining PDF counts for each tool, ad-reward identifiers, and PDF save-confirmation records, including the selected document's URI and size. Version 2.8 and later does not create these records or use them to limit the tools. Records saved by an earlier version may remain on your device after you update.</li>
 </ul>
 <p>
-          These records support the tools, restore their local state, check access, and prevent duplicate
+          These records support the tools, restore their local state, and prevent duplicate trip plans or
+          bonuses. Versions earlier than 2.8 also use them to check access and prevent duplicate
           rewards or PDF deductions. Workout execution uses the routine and timer state; it does not
           measure your physical activity, heart rate, or other biometric data. Expense information is
           entered manually; the app does not connect to banks or card accounts or process payments.
@@ -163,7 +166,7 @@
 <div lang="ko">
 <h4>Android 추가 설명 — 한국어 보충 안내 (이 페이지 전체의 번역이 아닙니다)</h4>
 <p>
-          Android는 규칙과 성공·실패·정정 기록, 포인트·슬롯·업적·트로피를 기기 내 Room 데이터베이스에 저장합니다.
+          Android는 규칙과 성공·실패·정정 기록, 포인트·슬롯·업적·트로피, 하루지기 기록(2.8부터는 지어 준 이름 포함)을 기기 내 Room 데이터베이스에 저장합니다.
           환경설정, 알림 설정, 안내·리뷰 요청 이력과 위젯 연결·표시 설정은 DataStore에 저장합니다.
           해당 도구가 포함된 Android 버전은 다음 자료를 기기의 앱 전용 파일에 보관합니다.
         </p>
@@ -171,11 +174,13 @@
 <li>여행 이름과 날짜, 일정 제목과 시각, 메모와 완료 체크.</li>
 <li>사용자가 직접 입력한 운동 루틴 이름, 운동·휴식 단계, 시간과 메모.</li>
 <li>사용자가 직접 입력한 지출정리 이름, 섹터, 항목명, 선택적으로 입력한 예상 금액, 결제일, 결제수단 별칭과 메모.</li>
-<li>지출정리에서 고른 통화와 운동을 마친 날짜. 앱은 통화를 제안하고 지역별 광고 보호를 적용하려고 유심 또는 기기의 나라를 기기 안에서 읽습니다. 나라 정보는 앱에 저장하거나 TimeBorns 서버로 보내지 않습니다.</li>
-<li>이용기한, 도구별 PDF 잔여 횟수, 보상 처리 식별자, 운동 완료 보너스 수령일, 선택한 문서의 URI와 크기를 포함한 PDF 저장 확인 기록.</li>
+<li>지출정리에서 고른 통화와 운동을 마친 날짜. 앱은 통화를 제안하고 지역별 광고 보호를 적용하려고 유심 또는 기기의 나라를 기기 안에서 읽습니다. 2.8부터는 지역별 광고 보호를 위해 연결된 이동통신망의 나라도 읽습니다. 나라 정보는 앱에 저장하거나 TimeBorns 서버로 보내지 않습니다.</li>
+<li>운동 완료 보너스 수령일과, 한 번의 요청으로 같은 여행 일정이 두 번 만들어지지 않게 하는 내부 식별자.</li>
+<li>2.8 이전 버전: 이용기한, 도구별 PDF 잔여 횟수, 광고 보상 식별자, 선택한 문서의 URI와 크기를 포함한 PDF 저장 확인 기록. 2.8부터는 이 기록을 새로 만들지 않고 도구 이용을 제한하는 데 쓰지 않습니다. 이전 버전에서 저장된 기록은 업데이트한 뒤에도 기기에 남아 있을 수 있습니다.</li>
 </ul>
 <p>
-          이 자료는 각 도구의 동작, 로컬 상태 복구, 이용권 확인, 보상과 PDF 차감의 중복 방지에 사용됩니다.
+          이 자료는 각 도구의 동작, 로컬 상태 복구, 여행 일정과 보너스의 중복 방지에 사용됩니다.
+          2.8 이전 버전에서는 이용권 확인, 보상과 PDF 차감의 중복 방지에도 사용됩니다.
           운동 실행은 입력한 루틴과 타이머 상태를 사용하며 실제 신체 활동, 심박수나 생체 정보를 측정하지 않습니다.
           지출 정보는 수기로 입력하며 은행·카드 계정 연동이나 결제를 처리하지 않습니다.
         </p>
@@ -380,12 +385,18 @@
           according to your Android and Google backup settings. Its retention and deletion are
           controlled through those platform settings, not by TimeBorns.
         </p>
-<h3 id="android-pdf">6.2 Android Version — Expiry, Deletion, and PDF Export</h3>
+<h3 id="android-pdf">6.2 Android Version — Access, Deletion, and PDF Export</h3>
 <p>
-          Travel plans, workout routines, and expense records are not automatically deleted when access
-          expires or a trip ends. You can still view and delete them. Editing requires valid access, and
-          starting a new workout requires a valid workout slot. PDF export remains subject to the separate
-          PDF counts for the selected tool.
+          In Android app version 2.8 and later, the travel, workout, expense, and PDF tools are free, with
+          no access period and no PDF count. You can view, edit, and delete your records, start workouts,
+          and export PDFs without watching a rewarded ad. Records are not automatically deleted when a
+          trip ends.
+        </p>
+<p>
+          In versions earlier than 2.8, records are not automatically deleted when access expires or a
+          trip ends, and you can still view and delete them. In those versions, editing requires valid
+          access, starting a new workout requires a valid workout slot, and PDF export is subject to the
+          separate PDF counts for the selected tool.
         </p>
 <p>
           When you request a PDF, the app creates a temporary document from the selected travel plan,
@@ -401,11 +412,15 @@
           copies are separate and remain subject to the controls described in Section 5.2.
         </p>
 <div lang="ko">
-<h4>Android의 만료·삭제·PDF 저장 — 한국어 보충 안내</h4>
+<h4>Android의 이용·삭제·PDF 저장 — 한국어 보충 안내</h4>
 <p>
-          여행 일정, 운동 루틴과 지출 자료는 이용기한이 만료되거나 여행이 끝나도 자동으로 삭제되지 않습니다.
-          열람과 삭제는 계속 가능하며, 편집에는 유효한 이용권이 필요합니다.
-          새 운동 실행에는 유효한 운동 보관칸이 필요합니다.
+          Android 2.8부터 여행 일정, 운동 루틴, 지출정리와 PDF 저장은 이용기한과 횟수 제한 없이 무료입니다.
+          보상형 광고를 보지 않아도 자료를 열람·편집·삭제하고, 운동을 실행하고, PDF로 저장할 수 있습니다.
+          여행이 끝나도 자료는 자동으로 삭제되지 않습니다.
+        </p>
+<p>
+          2.8 이전 버전에서도 이용기한이 만료되거나 여행이 끝났다고 자료가 자동으로 삭제되지 않으며, 열람과 삭제는 계속 가능합니다.
+          다만 편집에는 유효한 이용권이, 새 운동 실행에는 유효한 운동 보관칸이 필요하고,
           PDF 저장은 선택한 도구의 별도 PDF 잔여 횟수에 따릅니다.
         </p>
 <p>
@@ -442,8 +457,9 @@
 <p>
           For the Toss mini app's expired travel, workout, and expense records, viewing and
           deletion remain available; editing requires renewal as described in Section 6.1.
-          The same viewing and deletion controls are available for expired Android travel, workout, and
-          expense records, subject to the access limits described in Section 6.2.
+          In Android app version 2.8 and later, you can view, edit, and delete travel, workout, and expense
+          records without an access period. In earlier Android versions, viewing and deletion remain
+          available for expired records, subject to the access limits described in Section 6.2.
         </p>
 <p>
           Data handled independently by Toss, Google Play, Google Mobile Ads, or Android system
