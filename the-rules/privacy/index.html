@@ -69,8 +69,9 @@
 <div class="page-content">
 <div class="policy-date">
 <strong>Initial Effective Date:</strong> September 28, 2026<br/>
-<strong>Revision Effective Date:</strong> December 28, 2026 — Free travel, workout, expense, and PDF tools in the Android app (Android 2.8)<br/>
-<span lang="ko">최초 시행: 2026-09-28 · 이번 개정 적용: 2026-12-28 (Android 2.8 여행 · 운동 · 지출 · PDF 무료 이용 반영) · 이전 개정: 2026-12-24</span><br/>
+<strong>Revision Effective Date:</strong> December 29, 2026 — Free travel, workout, expense, and PDF tools and Harujigi records in the Toss mini app (Toss 0.6.0)<br/>
+<strong>Previous Revision:</strong> December 28, 2026 — Free travel, workout, expense, and PDF tools in the Android app (Android 2.8)<br/>
+<span lang="ko">최초 시행: 2026-09-28 · 이번 개정 적용: 2026-12-29 (토스 v0.6.0 여행 · 운동 · 지출 · PDF 무료 이용과 하루지기 기록 반영) · 이전 개정: 2026-12-28 (Android 2.8 여행 · 운동 · 지출 · PDF 무료 이용 반영), 2026-12-24</span><br/>
 <strong>App:</strong> The Rules  · 
         <strong>Developer:</strong> TimeBorns
         (<a href="mailto:timebornsofficial@gmail.com" style="color:var(--gold-dark);">timebornsofficial@gmail.com</a>)
@@ -126,7 +127,10 @@
 <li>Travel plan names and dates, daily itinerary items, notes, and checks you enter</li>
 <li>Workout routine names, ordered exercise and rest steps, notes, and timer durations you set</li>
 <li>The expense table name, sectors, item names, optional expected amounts, payment days, payment-method aliases, and notes you enter</li>
-<li>Travel-plan, workout-slot, and expense-table access expiry times; per-tab remaining PDF export counts; and reward-processing records used to avoid duplicate grants</li>
+<li>Harujigi records: the name you give it (up to 10 characters), the decorations you own and use, and its growth, training, walk, and room records</li>
+<li>The dates you last received the daily ad points and the workout completion bonus, and internal identifiers that prevent one request from being applied twice</li>
+<li>Records from versions earlier than 0.6.0: expiry times, remaining PDF counts, and ad-reward records. These may remain on your device. The app does not use them to limit the tools and does not clear them separately, but an old expiry time may be replaced when you add a routine or an expense item.</li>
+<li>A distant expiry date saved with new travel plans, workout routines, and the expense table so that they also work in earlier versions. The current version does not use this date.</li>
 </ul>
 <p>
           Expense amounts are user-entered estimates. A blank amount is stored as not entered,
@@ -136,8 +140,9 @@
 <p>
           These records are kept in the mini app's on-device storage through Toss platform storage.
           The Rules does not upload this content to a TimeBorns server or provide TimeBorns cloud synchronization.
-          PDF export and separate platform or advertising processing are described below.
+          PDF and card-image export and separate platform or advertising processing are described below.
         </p>
+<p lang="ko">토스 미니앱은 하루지기에게 지어 준 이름(최대 10자), 산 꾸미기와 쓰고 있는 꾸미기, 성장 · 훈련 · 산책 · 방 기록을 기기에 저장합니다. 하루 한 번 받는 광고 포인트와 운동 완료 보너스를 마지막으로 받은 날짜, 같은 요청이 두 번 처리되지 않게 하는 내부 식별자도 저장합니다. v0.6.0 이전 버전에서 저장된 이용기한, PDF 잔여 횟수, 광고 보상 기록은 기기에 남아 있을 수 있습니다. 앱은 이 기록을 이용을 제한하는 데 쓰지 않고 따로 지우지도 않지만, 운동 루틴이나 지출 항목을 새로 추가하면 예전 기한이 새 값으로 바뀔 수 있습니다. 새로 만든 여행 일정, 운동 루틴과 지출 관리표에는 이전 버전에서도 열리도록 먼 날짜의 기한 값을 함께 저장하며, 지금 버전은 이 값을 쓰지 않습니다. 이 기록은 TimeBorns 서버로 보내지 않습니다.</p>
 <h3 id="android-data">2.2 Android Version — Additional Local Records</h3>
 <p>
           Android versions with these tools store the following in app-private files on the device:
@@ -307,7 +312,7 @@
           or showing or tapping the rating guide. TimeBorns uses these statistics to
           understand how features are used and to improve the app. TimeBorns adds only the action name and
           preset values, such as daily or monthly, success or failure, the type of tool, the result of a
-          PDF export, or the reminder consent result. It does not add your rule text, titles, notes, amounts, dates, or payment-method aliases.
+          PDF export, or the reminder consent result. It does not add your rule text, titles, notes, amounts, dates, payment-method aliases, or your Harujigi's name.
           Toss processes the information its analytics feature attaches by default.
         </p>
 <p>
@@ -328,7 +333,7 @@
           알림 동의 안내와 그 결과, 별점 안내를 보이거나 누른 일 같은 일이 있었다는 이벤트를
           토스의 분석 기능으로 보냅니다. TimeBorns는 이 통계를 기능별 이용을 확인하고 앱을 개선하는 데 사용합니다.
           TimeBorns가 넣는 정보는 이벤트 이름과 미리 정한 값(매일·매월, 성공·실패, 도구 종류, PDF 저장 결과, 알림 동의 결과 등)뿐이며,
-          규칙 문장·제목·메모·금액·날짜·결제수단 별칭은 넣지 않습니다. 토스 분석 기능이 기본으로 붙이는 정보는 토스가 처리합니다.
+          규칙 문장·제목·메모·금액·날짜·결제수단 별칭·하루지기 이름은 넣지 않습니다. 토스 분석 기능이 기본으로 붙이는 정보는 토스가 처리합니다.
         </p>
 <p>
           토스가 이 미니앱용으로 발급한 익명 식별키를 받아 기기에 저장하며, TimeBorns 서버로 보내지 않습니다.
@@ -360,12 +365,9 @@
           app's local data. TimeBorns does not maintain a server-side copy of your rule content
           and cannot restore it from a TimeBorns server.
         </p>
-<h3>6.1 Toss Mini App Version — Expiry, Deletion, and PDF Export</h3>
+<h3>6.1 Toss Mini App Version — Deletion, PDF Export, and Card Images</h3>
 <p>
-          Travel plans, workout routines, and expense records are not automatically deleted
-          when their three-month access period expires or when a trip ends. You can still view
-          and delete them; PDF export remains available subject to separate PDF counts.
-          Editing requires renewal, and an expired workout slot also prevents starting a new run.
+          From version 0.6.0, the travel, workout, expense, and PDF tools are free, with no time limit and no PDF count. You can view, edit, and delete your records, start workouts, and export PDFs without watching an ad, including records that had expired in an earlier version. Records are not automatically deleted when a trip ends.
         </p>
 <p>
           When you request a PDF, the app creates an image-based document from the selected
@@ -375,11 +377,13 @@
           or share the file using the options available on your device.
         </p>
 <p>
-          PDF files are readable copies, not backups that restore the app's data, access periods,
-          or remaining export counts. Deleting a record in the app does not delete a PDF
-          already saved or shared elsewhere. Manage those copies separately in the relevant
+          When your Harujigi is fully grown, you can make a card image of it. The app draws the image on your device and passes it to the platform's file-saving interface. The card shows your Harujigi's picture and name, its job, how many days and times you kept your rules with it, and its most-trained skills. It does not include the text of your rules. You choose where to save or share it.
+        </p>
+<p>
+          PDF files and card images are copies, not backups that restore the app's data. Deleting a record in the app does not delete a file already saved or shared elsewhere. Manage those copies separately in the relevant
           device, storage, or sharing service.
         </p>
+<p lang="ko">토스 v0.6.0부터 여행, 운동, 지출, PDF 도구는 이용 기간과 횟수 제한 없이 무료입니다. 광고를 보지 않아도 자료를 보고, 고치고, 지우고, 운동을 실행하고, PDF로 저장할 수 있으며, 이전 버전에서 기한이 끝난 자료도 같습니다. 여행이 끝나도 자료는 자동으로 삭제되지 않습니다. 다 자란 하루지기는 카드 이미지로 만들 수 있습니다. 이미지는 기기 안에서 그려 기기의 저장·공유 창으로 넘기며, 보낼 곳은 사용자가 고릅니다. 카드에는 하루지기의 그림과 이름, 직업, 함께 규칙을 지킨 날과 횟수, 많이 한 훈련이 들어가고 규칙 글은 들어가지 않습니다. PDF와 카드 이미지는 앱 자료를 복원하는 백업이 아니며, 앱에서 기록을 지워도 이미 저장하거나 공유한 파일은 지워지지 않습니다.</p>
 <p>
           On Android, an operating-system backup or device-transfer copy may exist separately
           according to your Android and Google backup settings. Its retention and deletion are
@@ -455,8 +459,7 @@
           You can view, edit, and delete your rules and records directly within the app.
         </p>
 <p>
-          For the Toss mini app's expired travel, workout, and expense records, viewing and
-          deletion remain available; editing requires renewal as described in Section 6.1.
+          In the Toss mini app, you can view, edit, and delete travel, workout, and expense records without a time limit, including records that had expired in an earlier version. You can also change the name of the Harujigi you are raising.
           In Android app version 2.8 and later, you can view, edit, and delete travel, workout, and expense
           records without an access period. In earlier Android versions, viewing and deletion remain
           available for expired records, subject to the access limits described in Section 6.2.
